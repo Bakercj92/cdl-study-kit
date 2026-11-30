@@ -1,0 +1,182 @@
+{
+ "gk-201": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.7.1 Space Ahead: 'at least one second for each 10 feet of vehicle length at speeds below 40 mph' (offset 100000; 2.7.1 heading at end of offset 0)"
+ },
+ "gk-202": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.7.1: 'At greater speeds, you must add 1 second for safety.' 30 ft -> 3 s +1 = 4 s (offset 100000)"
+ },
+ "gk-203": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.7.2: 'Increase your following distance.' / 'It also makes it easier for the tailgater to get around you.' (offset 100000)"
+ },
+ "gk-204": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.7.2: 'signal early, and reduce speed very gradually.' / 'Don't turn on your taillights or flash your brake lights.' / 'Don't speed up.' (offset 100000)"
+ },
+ "gk-205": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.7.3: 'keeping your vehicle centered in your lane and avoid driving alongside others.' / 'You may be trapped when you need to change lanes.' (offset 100000)"
+ },
+ "gk-206": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.7.4: 'An empty van is higher than a loaded one.' / 'If you aren't sure you can make it, take another route.' (offset 100000)"
+ },
+ "gk-207": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.7.4: 'Re-paving or packed snow may have reduced the clearances since the heights were posted.' (offset 100000)"
+ },
+ "gk-208": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.7.6: 'Keep the rear of your vehicle close to the curb.' / 'Don't turn wide to the left as you start the turn.' / 'A following driver may think you are turning left and try to pass you on the right.' (offset 100000)"
+ },
+ "gk-209": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.7.6: 'If there are two turning lanes, always take the right turn lane.' / 'Drivers on your left can be more readily seen.' (offset 100000)"
+ },
+ "gk-210": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.7.7: 'you may need a much larger gap to enter traffic than you would in a car.' / 'make sure you can get all the way across before traffic reaches you.' (offset 100000)"
+ },
+ "gk-211": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.8.1: 'A hazard is any road condition or other road user (driver, bicyclist, pedestrian) that is a possible danger.' / 'it is no longer just a hazard; it is an emergency.' (offset 100000)"
+ },
+ "gk-212": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.8.3 Blocked Vision: 'If you only can see the rear or front end of a vehicle but not the driver, then he or she can't see you.' / 'Always be prepared to stop.' (offset 100000)"
+ },
+ "gk-213": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.8.3 Impaired Drivers: 'Drivers who are sleepy, have had too much to drink...' clue list incl. 'Open window in cold weather.' (offset 100000)"
+ },
+ "gk-214": {
+  "verdict": "FIX",
+  "defect": "why overstates: 'Ramp speeds are often set with cars in mind' -- the manual says posted ramp speeds 'may be safe for automobiles' but never says they are set for cars.",
+  "correction": "{\"why\": \"Posted ramp speeds may be safe for cars but not for big or heavily loaded rigs. Get slow enough before you reach the curved part, especially on ramps that go downhill and turn at the same time.\"}",
+  "evidence": "2.8.2 Hazardous Roads, Off Ramps/On Ramps: 'Off ramps and on ramps often have speed limit signs posted.' / 'these speeds may be safe for automobiles, but may not be safe for larger vehicles or heavily loaded vehicles.' (offset 100000)"
+ },
+ "gk-215": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.9.4: 'Disqualification is 60 days for the second offense within 3 years' / '120 days for three or more offenses within 3 years' (offset 100000)"
+ },
+ "gk-216": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.9.4: 'dialing a mobile telephone by pressing more than a single button' / 'hands-free mobile phone that is located close to you' / emergency exception 'to communicate with law enforcement officials or other emergency services' (offset 100000)"
+ },
+ "gk-217": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.9.5: 'takes your eyes from the road for an average of 4.6 seconds' / 'At 55 mph, you would travel 371 feet, or the length of an entire football field'; 2.9.4: dialing 3.8 s (offset 100000)"
+ },
+ "gk-218": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.9.7: 'Vehicles traveling at inconsistent speeds.' / 'Give a distracted driver plenty of room' (offset 100000)"
+ },
+ "gk-219": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.10.1: 'Road rage is operating a motor vehicle with the intent of doing harm to others...' / 'Aggressive driving is the act of operating a motor vehicle in a selfish, bold, or pushy manner' (offset 100000)"
+ },
+ "gk-220": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.10.3: 'First and foremost, make every attempt to get out of their way.' / 'Avoid eye contact.' / 'and can do it safely, call the police.' (offset 100000)"
+ },
+ "gk-221": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.11.5: 'Dim your lights within 500 feet of an oncoming vehicle and when following another vehicle within 500 feet.' (offset 100000)"
+ },
+ "gk-222": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.11.5: 'Use high beams when it is safe and legal to do so.' / 'Some drivers make the mistake of always using low beams.'; 2.11.4: low beams ~250 feet (offset 100000)"
+ },
+ "gk-223": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.11.2: 'If you are drowsy, the only safe cure is to get off the road and get some sleep.' / 'go to sleep for the night or take a 15 - 20 minute nap' / caffeine 'can increase awareness for a few hours' (offset 100000)"
+ },
+ "gk-224": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.12 Driving in Fog: 'Use low-beam headlights and fog lights for best visibility even in daytime' / 'Turn on your 4-way flashers.' / 'Slow down before you enter fog.' (offset 100000)"
+ },
+ "gk-225": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.13.1: 'at least 4/32 inch tread depth in every major groove on front tires and at least 2/32 inch on other tires' (offset 100000)"
+ },
+ "gk-226": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.13.2: 'A lack of spray from other vehicles indicates ice has formed on the road.' / 'check your mirrors and wiper blades for ice' (offset 100000)"
+ },
+ "gk-227": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.13.2: 'maintain light pressure on the brakes for a short distance to heat them up and dry them out.' / 'Make a test stop when safe to do so.' (offset 100000)"
+ },
+ "gk-228": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.14.1: 'Air pressure increases with temperature. Do not let air out or the pressure will be too low when the tires cool off.' (offset 100000)"
+ },
+ "gk-229": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.14.1: 'Never remove the radiator cap or any part of the pressurized system until the system has cooled.' / 'Steam and boiling water can spray under pressure and cause severe burns.' (offset 100000)"
+ },
+ "gk-230": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.14.1: 'Inspect the tires every two hours or every 100 miles when driving in very hot weather.' / 'If a tire is too hot to touch, remain stopped until the tire cools off.' (offset 100000)"
+ }
+}

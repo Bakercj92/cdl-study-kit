@@ -1,0 +1,18 @@
+[
+ {"id":"licensing","name":"CDL basics: classes, endorsements, permits, tests","refs":"1.1, 1.2, 1.4, VA Supplement"},
+ {"id":"disqualifications","name":"Disqualifications and violations","refs":"1.3"},
+ {"id":"inspection","name":"Vehicle inspection","refs":"2.1"},
+ {"id":"basic-control","name":"Basic control: accelerating, steering, stopping, backing","refs":"2.2"},
+ {"id":"shifting","name":"Shifting gears and retarders","refs":"2.3"},
+ {"id":"seeing-communicating","name":"Seeing and communicating","refs":"2.4, 2.5"},
+ {"id":"speed","name":"Controlling speed and stopping distance","refs":"2.6"},
+ {"id":"space","name":"Managing space","refs":"2.7"},
+ {"id":"hazards","name":"Hazards, distracted and aggressive drivers","refs":"2.8, 2.9, 2.10"},
+ {"id":"conditions","name":"Night, fog, winter and hot weather","refs":"2.11 to 2.14"},
+ {"id":"rail-crossings","name":"Railroad crossings","refs":"2.15"},
+ {"id":"mountain","name":"Mountain driving and downgrades","refs":"2.16"},
+ {"id":"emergencies","name":"Emergencies, ABS and skids","refs":"2.17 to 2.19"},
+ {"id":"crashes-fires","name":"Crashes and fires","refs":"2.20, 2.21"},
+ {"id":"alcohol-hazmat","name":"Alcohol, drugs, illness, hazmat basics","refs":"2.22, 2.23"},
+ {"id":"cargo","name":"Transporting cargo safely","refs":"Section 3"}
+]

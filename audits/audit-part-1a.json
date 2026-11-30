@@ -1,0 +1,182 @@
+{
+ "gk-101": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "\"Any single vehicle with a gross vehicle weight rating (GVWR) of 26,001 pounds or more.\" Sec 1 intro p.1-1, dmv60a WebFetch offset 0"
+ },
+ "gk-102": {
+  "verdict": "FIX",
+  "defect": "why overstates: 'Class A is about the trailer' drops the GCWR 26,001+ condition, so it teaches that any towed unit over 10,000 lb makes a Class A combo. Key, quote and ref are correct.",
+  "correction": "{\"why\": \"It takes both: a combination with a GCWR of 26,001 pounds or more is Class A when what you tow is rated over 10,000 pounds.\"}",
+  "evidence": "\"falls in Group A provided the GVWR of the vehicle(s) being towed is more than 10,000 pounds\" Sec 1 CDL Classifications, dmv60a WebFetch offset 0"
+ },
+ "gk-103": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "\"A vehicle designed to transport 16 or more passengers (including the driver).\" Sec 1 intro, dmv60a WebFetch offset 0"
+ },
+ "gk-104": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "Tank Vehicle (N): \"an individual rated capacity of more than 119 gallons and an aggregate rated capacity of 1,000 gallons or more\" Sec 1 Endorsements, dmv60a WebFetch offset 0"
+ },
+ "gk-105": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "\"The only endorsements that may be added to a Commercial Learner's Permit (CLP) are:\" followed by P, S, N. Sec 1 Endorsements, dmv60a WebFetch offset 0"
+ },
+ "gk-106": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "\"You must notify your employer within 30 days of conviction for any traffic violations (except parking).\" 1.4, dmv60a WebFetch offset 0"
+ },
+ "gk-107": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "\"You must notify your employer within two business days if your license is suspended, revoked, or canceled\" 1.4, dmv60a WebFetch offset 0"
+ },
+ "gk-108": {
+  "verdict": "FIX",
+  "defect": "ref points to the wrong heading: the 14-day rule is not under the Supplement's 'Commercial Learner's Permit' heading (that section only says the permit is valid one year); it sits under 'CDL Endorsements'. Key, quote and why are correct.",
+  "correction": "{\"ref\": \"VA-Supp: CDL Endorsements\"}",
+  "evidence": "\"If you have never held a CDL, you will be required to obtain and hold a commercial learner's permit\" / \"for a minimum of 14 days...\" under CDL Endorsements, dmv60v (VA Supplement) WebFetch (confirmed in two separate calls; PDF layout could affect heading attribution)"
+ },
+ "gk-109": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "\"you must be a commercial driver at least 21 years of age to drive across state lines\"; \"You must be at least 18 years of age to hold a CDL.\"; K restriction \"valid only in Virginia.\" CDL Age Requirements, dmv60v (VA Supplement) WebFetch"
+ },
+ "gk-110": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "\"You may take the CDL knowledge exam(s) only once per business day.\" Testing, dmv60v (VA Supplement) WebFetch"
+ },
+ "gk-111": {
+  "verdict": "FIX",
+  "defect": "why adds a fact not in the manual: '.08% car limit'. Neither 1.3.2 nor 2.22 states a .08% limit for car drivers (2.22 only has a BAC chart). It also makes a distractor look 'right' in another context.",
+  "correction": "{\"why\": \"For anyone driving a CMV, a BAC of .04% or more is illegal. Even a detectable amount under .04% puts you out of service for 24 hours.\"}",
+  "evidence": "\"It is illegal to operate a CMV if your blood alcohol concentration (BAC) is .04% or more.\" 1.3.2, dmv60a WebFetch offset 0; .08 car limit NOT FOUND at offsets 0, 100000, 200000"
+ },
+ "gk-112": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "\"You will be put out-of-service for 24 hours if you have any detectable amount of alcohol under .04%.\" 1.3.2, dmv60a WebFetch offset 0"
+ },
+ "gk-113": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "One-year first-offense list includes \"Leaving the scene of an accident involving a CMV.\" 1.3.2, dmv60a WebFetch offset 0"
+ },
+ "gk-114": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "\"You will lose your CDL for at least three years if the offense occurs while you are operating a CMV\" + \"that is placarded for hazardous materials.\" 1.3.2, dmv60a WebFetch offset 0"
+ },
+ "gk-115": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "\"You will lose your CDL for life for a second offense.\" 1.3.2, dmv60a WebFetch offset 0"
+ },
+ "gk-116": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "\"excessive speeding (15 mph or more above the posted limit)\" 1.3.3, dmv60a WebFetch offset 0"
+ },
+ "gk-117": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "\"For at least 60 days if you have committed two serious traffic violations within a three-year period\" (120 days for 3+). 1.3.3, dmv60a WebFetch offset 0"
+ },
+ "gk-118": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "\"For at least 90 days if you have committed your first violation of an out-of-service order.\" 1.3.4, dmv60a WebFetch offset 0"
+ },
+ "gk-119": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "\"Safety is the most important reason you inspect your vehicle\"; \"Federal and state laws require that drivers inspect their vehicles.\" 2.1.1, dmv60a WebFetch offset 0"
+ },
+ "gk-120": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "\"You need at least 4/32-inch tread depth in every major groove on front tires.\" \"You need 2/32 inch on other tires.\" 2.1.3, dmv60a WebFetch offset 0"
+ },
+ "gk-121": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "\"Steering wheel play of more than 10 degrees\" ... \"can make it hard to steer.\" 2.1.3, dmv60a WebFetch offset 0. Annotation only: why says \"hard to control\"; manual says \"hard to steer\"."
+ },
+ "gk-122": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "\"If one-fourth or more are missing, it will put the vehicle \"out of service\", but any defect could be dangerous.\" 2.1.3, dmv60a WebFetch offset 0"
+ },
+ "gk-123": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "\"three reflective triangles or at least 6 fuses or 3 liquid burning flares\" 2.1.3; Step 3 2.1.5: \"Three red reflective triangles\". dmv60a WebFetch offset 0"
+ },
+ "gk-124": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "Required: fire extinguisher, \"Spare electrical fuses (unless equipped with circuit breakers)\", warning devices for parked vehicles (2.1.3). Chains, tire-changing equipment, phone list, accident kit are \"optional items\" (2.1.5). dmv60a WebFetch offset 0"
+ },
+ "gk-125": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "\"Rust around wheel nuts may mean the nuts are loose--check tightness.\" 2.1.3, dmv60a WebFetch offset 0"
+ },
+ "gk-126": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "\"pump the brake pedal three times. Then apply firm pressure to the pedal and hold for five seconds.\" \"The pedal should not move.\" \"If it does, there may be a leak or other problem.\" 2.1.5 Step 7, dmv60a WebFetch offset 0"
+ },
+ "gk-127": {
+  "verdict": "FIX",
+  "defect": "why adds an unsupported claim: 'Slower than that points to a problem with the air system.' The manual gives no cause or meaning for slow build-up at this step. Key, quote and ref are correct.",
+  "correction": "{\"why\": \"During the in-cab gauge check, air pressure should climb from 50 to 90 psi in 3 minutes or less, then keep building to governor cut-out (usually around 120 to 140 psi).\"}",
+  "evidence": "\"Pressure should build from 50 to 90 psi within 3 minutes.\" next: \"Build air pressure to governor cut-out (usually around 120 – 140 psi.\" 2.1.5 Step 3, dmv60a WebFetch offset 0; cause of slow build-up NOT FOUND"
+ },
+ "gk-128": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "\"Parking, clearance, and identification lights clean, operating, and proper color (amber at front).\" 2.1.5 Step 5 (Front), dmv60a WebFetch offset 0"
+ },
+ "gk-129": {
+  "verdict": "FIX",
+  "defect": "why adds an unsupported reason: 'Loads settle early.' Neither 2.1.6 nor 3.1 gives a reason for the 50-mile check (3.1 only says re-checks are 'to keep the load secure'). Key, quote and ref are correct.",
+  "correction": "{\"why\": \"Check your cargo and its tie-downs within the first 50 miles, then every 150 miles or every 3 hours, whichever comes first, to keep the load secure.\"}",
+  "evidence": "\"must inspect the securement of the cargo within the first 50 miles of a trip\" / \"every 150 miles or every three hours (whichever comes first) after\" 2.1.6, dmv60a WebFetch offset 0; 3.1 consistent, no reason given, dmv60a WebFetch offset 200000"
+ },
+ "gk-130": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "\"Keep a copy of your report in the vehicle for one day.\" \"That way, the next driver can learn about any problems you have found.\" 2.1.7, dmv60a WebFetch offset 0"
+ }
+}

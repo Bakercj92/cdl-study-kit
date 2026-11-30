@@ -1,0 +1,218 @@
+{
+ "gk-231": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.15.5: \"It takes a typical tractortrailer unit at least 14 seconds to clear a single track\" ... \"more than 15 seconds to clear a double track.\" (offset 100000)"
+ },
+ "gk-232": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.15.2 (Cross-buck Signs): \"must stop no closer than 15 feet or more than 50 feet from the nearest rail of the nearest track\" (offset 100000)"
+ },
+ "gk-233": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.15.2 (Advance Warning Signs): \"The round, black-onyellow warning sign is placed ahead of a public railroad-highway crossing.\" (offset 100000)"
+ },
+ "gk-234": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.15.3: \"a train on one track may hide a train on the other track\"; \"After one train has cleared a crossing, be sure no other trains are near\" (offset 100000)"
+ },
+ "gk-235": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.15.5: \"Do not shift gears while crossing railroad tracks.\" (offset 100000)"
+ },
+ "gk-236": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.15.6: \"If for any reason you get stuck on the tracks, get out of the vehicle and away from the tracks.\"; \"Call 911 or other emergency number\"; location \"especially the DOT number, if posted\" (offset 100000)"
+ },
+ "gk-237": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.15.6: \"Low slung units (lowboy, car carrier, moving van, possum-belly livestock trailer).\"; \"Single-axle tractor pulling a long trailer with its landing gear set to accommodate a tandem axle tractor\" (offset 100000)"
+ },
+ "gk-238": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.15.2 (Gates): \"Remain stopped until the gates go up and the lights have stopped flashing.\" (offset 100000)"
+ },
+ "gk-239": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.16.1: \"You must use the braking effect of the engine as the principal way of controlling your speed.\"; 2.16.4: brakes \"only a supplement to the braking effect of the engine\" (offset 100000)"
+ },
+ "gk-240": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.16.2: \"Shift the transmission to a low gear before starting down the grade.\"; \"You may not even be able to get back into any gear and all engine braking effect will be lost.\" (offset 100000)"
+ },
+ "gk-241": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.16.2: \"drivers of modern trucks may have to use lower gears going down a hill than would be required to go up the hill.\" (offset 100000)"
+ },
+ "gk-242": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.16.4: \"When your speed has been reduced to approximately five mph below your \\\"safe\\\" speed, release the brakes.\"; worked example \"gradually reduce your speed to 35 mph and then release the brakes.\" (offset 100000)"
+ },
+ "gk-243": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.16.4: \"This brake application should last for about three seconds.\" (offset 100000)"
+ },
+ "gk-244": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.16.3: \"Brakes out of adjustment will stop doing their share before those that are in adjustment.\"; \"The other brakes can then overheat and fade\" (offset 100000)"
+ },
+ "gk-245": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.16 intro (before 2.16.1): \"you have to apply them harder and harder to get the same stopping power.\"; \"they can keep fading until you cannot slow down or stop at all.\" (offset 100000)"
+ },
+ "gk-246": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.16.4: \"Escape ramps use a long bed of loose, soft material to slow a runaway vehicle, sometimes in combination with an upgrade.\"; \"Know escape ramp locations on your route.\" (offset 100000)"
+ },
+ "gk-247": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.17.1: \"Stopping is not always the safest thing to do in an emergency.\"; \"you can almost always turn to miss an obstacle more quickly than you can stop.\" (offset 100000)"
+ },
+ "gk-248": {
+  "verdict": "FIX",
+  "defect": "'why' gives the wrong reason. The head-on line ('won't force anyone into an opposing lane') is the manual's reason for moving right when blocked on BOTH sides, not for an oncoming driver drifting into your lane. The manual's reason here: the drifting driver will naturally swerve back into their own lane.",
+  "correction": "{\"why\": \"A move to your right is best. If the other driver realizes what has happened, their natural reaction will be to swerve back into their own lane.\"}",
+  "evidence": "2.17.1: \"If an oncoming driver has drifted into your lane, a move to your right is best. If that driver realizes what has happened, the natural response will be to return to his or her own lane.\" The head-on line belongs to: \"If you are blocked on both sides, a move to the right may be best. At least you won't force anyone into an opposing traffic lane and a possible headon collision.\" (offset 100000)"
+ },
+ "gk-249": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.17.1 (Leaving the Road): \"avoid using the brakes until your speed has dropped to about 20 mph. Then brake very gently to avoid skidding on a loose surface.\"; \"Keep One Set of Wheels on the Pavement, if Possible.\" (offset 100000)"
+ },
+ "gk-250": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.17.2: \"apply the brakes as hard as you can without locking the wheels.\"; \"Keep steering wheel movements very small\"; \"Emergency braking does not mean pushing down on the brake pedal as hard as you can.\" (offset 100000)"
+ },
+ "gk-251": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.17.3: \"Sometimes pumping the brake pedal will generate enough hydraulic pressure to stop the vehicle.\"; parking brake \"separate from the hydraulic brake system\"; escape route side road that \"flattens out or turns uphill\" (offset 100000)"
+ },
+ "gk-252": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.17.3: \"Make the move as soon as you know your brakes don't work.\"; \"The longer you wait, the faster the vehicle will go, and the harder it will be to stop.\" (offset 100000)"
+ },
+ "gk-253": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.17.4: \"Hold the Steering Wheel Firmly\"; \"Unless you're about to run into something, stay off the brake until the vehicle has slowed down.\" (offset 100000)"
+ },
+ "gk-254": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.18.3: \"Trailers will have yellow ABS malfunction lamps on the left side, either on the front or rear corner.\"; \"Tractors, trucks, and buses will have yellow ABS malfunction lamps on the instrument panel.\" (offset 100000)"
+ },
+ "gk-255": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.18.4: \"You may or may not be able to stop faster with ABS, but you should be able to steer around an obstacle while braking.\"; 2.18 intro: ABS \"does not decrease or increase your normal braking capability\"; 2.18.8: \"ABS won't allow you to drive faster, follow more closely\" (offset 100000)"
+ },
+ "gk-256": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.19.1: \"Taking your foot off the accelerator can easily stop them.\"; \"If it is very slippery, push the clutch in.\"; 2.19 cause: \"Supplying too much power to the drive wheels, causing them to spin.\" (offset 100000)"
+ },
+ "gk-257": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.19.3: \"the only way to stop the skid is to let the vehicle slow down.\"; \"Stop turning and/or braking so hard\" (offset 100000)"
+ },
+ "gk-258": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.19.2: \"This will let the rear wheels roll again, and keep the rear wheels from sliding.\"; \"Unless you turn the steering wheel quickly the other way, you may find yourself skidding in the opposite direction.\" (offset 100000)"
+ },
+ "gk-259": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.20.1: \"The first thing to do at an accident scene is to keep another accident from happening in the same spot.\"; \"Put on your flashers\"; triangles \"Make sure other drivers can see them in time\" (offset 100000)"
+ },
+ "gk-260": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.20.1: \"park away from the accident.\"; \"The area immediately around the accident will be needed for emergency vehicles.\" (offset 100000)"
+ },
+ "gk-261": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.20.3: \"Don't move a severely injured person unless the danger of fire or passing traffic makes it necessary.\"; \"Stop heavy bleeding by applying direct pressure to the wound.\"; \"Keep the injured person warm.\" (offset 100000)"
+ },
+ "gk-262": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.21.1: \"Tires. Under-inflated tires and duals that touch.\"; 2.21.2: \"Check the tires, wheels, and truck body for signs of heat whenever you stop.\" (offset 100000)"
+ },
+ "gk-263": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.21.3: \"The B:C type fire extinguisher is designed to work on electrical fires and burning liquids.\"; \"The A:B:C type is designed to work on burning wood, paper, and cloth as well.\" (offset 100000); fire table: \"B Gasoline, Oil, Grease, Other Greasy Liquids\" (offset 200000)"
+ },
+ "gk-264": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.21.3: \"When using the extinguisher, stay as far away from the fire as possible.\"; \"Position yourself upwind\"; \"Aim at the source or base of the fire, not up in the flames.\" (offset 100000)"
+ },
+ "gk-265": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.21.3: \"For a cargo fire in a van or box trailer, keep the doors shut\" ... \"especially if your cargo contains hazardous materials.\"; \"Opening the van doors will supply the fire with oxygen and can cause it to burn very fast.\" (offset 100000)"
+ },
+ "gk-266": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.21.3: \"Park in an open area, away from buildings, trees, brush, other vehicles\"; \"Don't pull into a service station!\"; \"Notify emergency services of your problem and your location.\" (offset 100000)"
+ }
+}

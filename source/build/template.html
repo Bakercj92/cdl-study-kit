@@ -1,0 +1,848 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>CDL Study Kit</title>
+<!--@HEAD-->
+<style>
+:root{
+  --bg:#f5f3ee; --surface:#ffffff; --surface2:#efece5; --text:#1c2226; --muted:#59636b;
+  --border:#d9d4c8; --accent:#1d5a85; --accent-ink:#ffffff; --accent-soft:#e3edf5;
+  --ok:#1c7343; --ok-soft:#e3f2e8; --bad:#a8281f; --bad-soft:#fae6e3; --warn:#9a6200;
+  --bar:#e2ddd2; --shadow:0 1px 2px rgba(0,0,0,.06);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#131619; --surface:#1c2024; --surface2:#252a2f; --text:#e7e9eb; --muted:#a4adb5;
+    --border:#353b41; --accent:#86bce6; --accent-ink:#0d1a24; --accent-soft:#1f3242;
+    --ok:#6cc893; --ok-soft:#183626; --bad:#f2948b; --bad-soft:#3d1d1a; --warn:#e3b45c;
+    --bar:#30363c; --shadow:none;
+  }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);
+  font:18px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  overflow-x:hidden;overflow-wrap:break-word;word-wrap:break-word}
+body.has-tabs{padding-bottom:calc(72px + env(safe-area-inset-bottom))}
+main{max-width:640px;margin:0 auto;padding:16px 16px 32px}
+h1{font-size:1.5rem;line-height:1.25;margin:8px 0 4px}
+h2{font-size:1.25rem;line-height:1.3;margin:24px 0 8px}
+h3{font-size:1.1rem;margin:20px 0 6px}
+p{margin:0 0 12px}
+.muted{color:var(--muted)}
+.small{font-size:.9rem}
+button{font:inherit;color:inherit;-webkit-tap-highlight-color:transparent}
+.btn{display:flex;align-items:center;justify-content:center;width:100%;min-height:52px;padding:12px 16px;
+  border-radius:12px;border:1.5px solid var(--border);background:var(--surface);font-weight:600;cursor:pointer;text-align:center}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.btn.danger{border-color:var(--bad);color:var(--bad);background:transparent}
+.btn.danger-solid{background:var(--bad);border-color:var(--bad);color:var(--surface)}
+.btn:focus-visible,.choice:focus-visible,.link:focus-visible,.tab:focus-visible,.row:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.btn[disabled]{opacity:.45;cursor:default}
+.stack{display:grid;gap:10px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.link{background:none;border:0;padding:10px 4px;min-height:44px;color:var(--accent);font-weight:600;cursor:pointer;text-align:left}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:18px 16px;margin:16px 0;box-shadow:var(--shadow)}
+.card h2{margin:0 0 4px}
+.facts{margin:12px 0 16px;padding:0;list-style:none}
+.facts li{padding:8px 0;border-top:1px solid var(--border)}
+.facts li:first-child{border-top:0}
+.facts b{font-weight:600}
+.notice{background:var(--surface2);border-radius:12px;padding:12px 14px;font-size:.95rem;margin:12px 0}
+.pill{display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.04em;padding:2px 8px;border-radius:99px;vertical-align:2px}
+.pill.pass{background:var(--ok-soft);color:var(--ok)}
+.pill.fail{background:var(--bad-soft);color:var(--bad)}
+/* topic list */
+.row{display:flex;justify-content:space-between;align-items:center;gap:12px;width:100%;min-height:56px;padding:12px 16px;
+  background:var(--surface);border:1.5px solid var(--border);border-radius:12px;cursor:pointer;text-align:left}
+.row .sub{color:var(--muted);font-size:.9rem;white-space:nowrap}
+/* quiz */
+.qbar{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.qbar .link{white-space:nowrap;flex:0 0 auto}
+.qbar .label{color:var(--muted);font-size:.9rem;text-align:right;min-width:0}
+.meter{height:6px;background:var(--bar);border-radius:99px;overflow:hidden;margin:4px 0 12px}
+.meter span{display:block;height:100%;background:var(--accent);border-radius:99px}
+.count{color:var(--muted);font-size:.95rem;margin:0 0 4px}
+.qtext{font-size:1.2rem;font-weight:600;line-height:1.4;margin:0 0 16px}
+.choices{display:grid;gap:10px}
+.choice{display:flex;gap:12px;align-items:flex-start;width:100%;min-height:56px;padding:14px 14px;border-radius:12px;
+  border:1.5px solid var(--border);background:var(--surface);text-align:left;cursor:pointer;line-height:1.4}
+.choice .letter{flex:0 0 28px;height:28px;border-radius:99px;display:flex;align-items:center;justify-content:center;
+  background:var(--surface2);font-weight:700;font-size:.9rem}
+.choice .ctext{flex:1;padding-top:2px}
+.choice .mark{flex:0 0 auto;font-weight:700;padding-top:2px}
+.choice.sel{border-color:var(--accent);background:var(--accent-soft)}
+.choice.sel .letter{background:var(--accent);color:var(--accent-ink)}
+.choice.right{border-color:var(--ok);background:var(--ok-soft)}
+.choice.right .letter{background:var(--ok);color:var(--surface)}
+.choice.wrong{border-color:var(--bad);background:var(--bad-soft)}
+.choice.wrong .letter{background:var(--bad);color:var(--surface)}
+.choice.dim{opacity:.6}
+.choice[disabled]{cursor:default;color:inherit}
+.actions{margin:16px 0 12px;display:grid;gap:10px}
+/* explanation */
+.explain{margin-top:16px;padding:16px;border-radius:14px;background:var(--surface);border:1px solid var(--border);scroll-margin-top:12px}
+.verdict{font-weight:700;font-size:1.1rem;margin-bottom:8px}
+.verdict.ok{color:var(--ok)}
+.verdict.no{color:var(--bad)}
+.ref{font-size:.9rem;color:var(--muted);margin:12px 0 6px;font-weight:600}
+blockquote{margin:0 0 12px;padding:8px 12px;border-left:4px solid var(--border);background:var(--surface2);border-radius:0 8px 8px 0;font-style:italic}
+/* results */
+.result{border-radius:16px;padding:20px 16px;text-align:center;margin:12px 0 8px;border:2px solid}
+.result.pass{background:var(--ok-soft);border-color:var(--ok)}
+.result.fail{background:var(--bad-soft);border-color:var(--bad)}
+.result .big{font-size:2.4rem;font-weight:800;letter-spacing:.06em;margin:0}
+.result.pass .big{color:var(--ok)}
+.result.fail .big{color:var(--bad)}
+.miss{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:16px;margin:12px 0}
+.miss .qtext{font-size:1.05rem;margin-bottom:10px}
+.ans{padding:8px 10px;border-radius:8px;margin:6px 0;font-size:.95rem}
+.ans.yours{background:var(--bad-soft)}
+.ans.correct{background:var(--ok-soft)}
+.miss .explain{margin-top:10px;border:0;padding:0;background:none}
+/* progress bars */
+.topic{padding:10px 0;border-top:1px solid var(--border)}
+.topic:first-of-type{border-top:0}
+.topic .top{display:flex;justify-content:space-between;gap:12px;font-size:.95rem}
+.topic .top > span:last-child{color:var(--muted);white-space:nowrap}
+.bar{height:10px;background:var(--bar);border-radius:99px;overflow:hidden;margin-top:6px}
+.bar span{display:block;height:100%;border-radius:99px}
+.bar .strong{background:var(--ok)}
+.bar .weak{background:var(--warn)}
+.weak-tag{color:var(--warn);font-weight:700;font-size:.85rem}
+/* study */
+.returnbar{position:sticky;top:0;z-index:5;background:var(--bg);margin:-16px -16px 8px;padding:8px 16px;border-bottom:1px solid var(--border)}
+.seg{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.seg .btn{width:auto;flex:1 1 auto;min-height:44px}
+.seg .btn[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+details.jump{background:var(--surface);border:1px solid var(--border);border-radius:14px;margin:12px 0 8px}
+details.jump summary{min-height:52px;padding:14px 16px;font-weight:600;cursor:pointer;list-style-position:inside}
+details.jump .stack{padding:0 12px 12px;gap:6px}
+details.jump .link{width:100%;padding:10px 8px;border-radius:8px}
+.guide{margin-top:8px}
+.guide h1{font-size:1.4rem}
+.guide h2{border-top:1px solid var(--border);padding-top:20px;margin-top:28px}
+.guide [id]{scroll-margin-top:72px}
+.guide ul,.guide ol{padding-left:1.3em;margin:0 0 12px}
+.guide li{margin:4px 0}
+.guide img{max-width:100%;height:auto}
+.guide .tablewrap{overflow-x:auto;margin:0 0 12px}
+.guide table{border-collapse:collapse;width:100%;font-size:.95rem}
+.guide th,.guide td{border:1px solid var(--border);padding:8px;text-align:left;vertical-align:top}
+.guide code{font-size:.9em;background:var(--surface2);padding:1px 4px;border-radius:4px}
+.guide pre{overflow-x:auto}
+.flash{animation:flash 1.6s ease-out}
+@keyframes flash{0%{background:var(--accent-soft)}100%{background:transparent}}
+/* tabs */
+.tabs{position:fixed;left:0;right:0;bottom:0;z-index:10;display:flex;background:var(--surface);border-top:1px solid var(--border);
+  padding-bottom:env(safe-area-inset-bottom)}
+.tabs[hidden]{display:none}
+.tab{flex:1;min-height:60px;border:0;background:none;font-weight:600;font-size:1rem;color:var(--muted);cursor:pointer;border-top:3px solid transparent}
+.tab[aria-current="page"]{color:var(--accent);border-top-color:var(--accent)}
+/* modal */
+.modal{position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.5);display:flex;align-items:flex-end;justify-content:center;padding:16px}
+.modal[hidden]{display:none}
+.modal .box{background:var(--surface);color:var(--text);border-radius:18px;padding:20px 16px;width:100%;max-width:480px;
+  margin-bottom:env(safe-area-inset-bottom)}
+.modal .box h2{margin-top:0}
+footer{max-width:640px;margin:0 auto;padding:0 16px 24px;color:var(--muted);font-size:.85rem}
+.syncline{display:flex;align-items:flex-start;gap:8px;color:var(--muted);font-size:.9rem;margin:0 0 8px}
+.syncline .dot{flex:0 0 8px;height:8px;margin-top:.5em;border-radius:99px;background:var(--muted)}
+.syncline.on .dot{background:var(--ok)}
+@media (prefers-reduced-motion: reduce){ .flash{animation:none} html{scroll-behavior:auto} }
+</style>
+</head>
+<body>
+<main id="app" tabindex="-1"></main>
+<footer id="foot"></footer>
+<nav class="tabs" id="tabs" aria-label="Main">
+  <button class="tab" data-act="tab" data-tab="home">Tests</button>
+  <button class="tab" data-act="tab" data-tab="study">Study</button>
+  <button class="tab" data-act="tab" data-tab="progress">Progress</button>
+</nav>
+<div class="modal" id="modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title">
+  <div class="box">
+    <h2 id="modal-title"></h2>
+    <p id="modal-msg"></p>
+    <div class="stack">
+      <button class="btn danger-solid" id="modal-yes"></button>
+      <button class="btn" id="modal-no">Cancel</button>
+    </div>
+  </div>
+</div>
+<script type="application/json" id="cdl-data">__DATA__</script>
+<script>
+(function(){
+'use strict';
+var DATA = JSON.parse(document.getElementById('cdl-data').textContent);
+var TESTS = DATA.tests || [];
+var BUILD_TARGET = '__TARGET__';   // "artifact" (claude.ai) or "github"
+var STORE_KEY = 'cdl-study-progress-v1';   // key kept from v1 so old progress is found and migrated
+var WEAK_PCT = 80;
+var storageOK = true;
+
+/* ---------- progress format ----------
+   P = {v:2, tests:{<testKey>: T}}
+   T = {v:2, resetAt:ms, q:{<qid>:{s:seen, r:right, last:1|0|null, ts:ms}}, mocks:[{id, t:ms, score, total, pct, pass}]}
+   One T per test is also what gets saved to the Claude account (one document per test). */
+var SAFE_ID = /^[A-Za-z0-9_.:~@+-]{1,100}$/;
+function num(x){ x = +x; return isFinite(x) && x >= 0 ? x : 0; }
+function emptyTest(){ return {v:2, resetAt:0, q:{}, mocks:[]}; }
+/* Clean one test's progress (from this device, an old version, or the account): numbers only,
+   valid ids only, stable key order so two copies can be compared as text. Also migrates v1 data
+   (no ts on answers, no id on mocks). */
+function normTest(t){
+  var out = emptyTest();
+  if(!t || typeof t !== 'object') return out;
+  out.resetAt = num(t.resetAt);
+  var q = (t.q && typeof t.q === 'object') ? t.q : {};
+  Object.keys(q).sort().forEach(function(id){
+    var r = q[id];
+    if(!SAFE_ID.test(id) || !r || typeof r !== 'object') return;
+    var s = Math.floor(num(r.s)), right = Math.min(Math.floor(num(r.r)), s);
+    var ts = num(r.ts);   // v1 records have no ts: they count as oldest (0)
+    if(out.resetAt && ts <= out.resetAt) return;   // answered before the newest reset
+    out.q[id] = {s:s, r:right, last:(r.last === 1 || r.last === 0) ? r.last : null, ts:ts};
+  });
+  var seen = {};
+  (Array.isArray(t.mocks) ? t.mocks : []).forEach(function(m){
+    if(!m || typeof m !== 'object') return;
+    var tm = num(m.t), total = Math.floor(num(m.total)), score = Math.min(Math.floor(num(m.score)), total);
+    var id = (typeof m.id === 'string' && SAFE_ID.test(m.id)) ? m.id : ('legacy-' + tm + '-' + score + '-' + total);
+    if(seen[id] || (out.resetAt && tm <= out.resetAt)) return;
+    seen[id] = 1;
+    out.mocks.push({id:id, t:tm, score:score, total:total, pct:Math.round(Math.min(num(m.pct), 100)), pass:m.pass === true});
+  });
+  out.mocks.sort(function(a,b){ return a.t - b.t || (a.id < b.id ? -1 : a.id > b.id ? 1 : 0); });
+  return out;
+}
+/* THE MERGE RULE: newest reset wins; per question keep the record with the later ts
+   (tie: more attempts, then more right); mock tests are the union by id; anything older than
+   the newest reset is dropped. Never sums, so merging the same data twice changes nothing. */
+function newer(a, b){
+  if(!a) return b; if(!b) return a;
+  if(a.ts !== b.ts) return a.ts > b.ts ? a : b;
+  if(a.s !== b.s) return a.s > b.s ? a : b;
+  return a.r >= b.r ? a : b;
+}
+function mergeTest(a, b){
+  a = normTest(a); b = normTest(b);
+  var m = {v:2, resetAt:Math.max(a.resetAt, b.resetAt), q:{}, mocks:a.mocks.concat(b.mocks)};
+  Object.keys(a.q).concat(Object.keys(b.q)).forEach(function(id){ m.q[id] = newer(a.q[id], b.q[id]); });
+  return normTest(m);
+}
+function testEmpty(t){ return !t.resetAt && !Object.keys(t.q).length && !t.mocks.length; }
+function blank(){ return {v:2, tests:{}}; }
+function normAll(p){
+  var out = blank();
+  if(p && typeof p === 'object' && p.tests && typeof p.tests === 'object'){
+    Object.keys(p.tests).forEach(function(k){ if(SAFE_ID.test(k)) out.tests[k] = normTest(p.tests[k]); });
+  }
+  return out;
+}
+
+/* ---------- storage (every access wrapped; falls back to memory) ---------- */
+function loadProgress(){
+  try{
+    var raw = window.localStorage.getItem(STORE_KEY);
+    if(!raw) return blank();
+    var parsed = JSON.parse(raw), p = normAll(parsed);
+    if(!parsed || parsed.v !== 2) window.localStorage.setItem(STORE_KEY, JSON.stringify(p));   // one-time migration from v1
+    return p;
+  }catch(e){ storageOK = false; return blank(); }
+}
+function saveLocal(){
+  try{ window.localStorage.setItem(STORE_KEY, JSON.stringify(P)); }
+  catch(e){ storageOK = false; }
+}
+var onProgressChange = function(){};   // the claude.ai build replaces this to sync to the account
+function saveProgress(){ saveLocal(); onProgressChange(); }
+function clearProgress(){
+  // Keep a reset marker per test so the reset also wins over older copies on other devices.
+  var now = stamp(), keys = {};
+  Object.keys(P.tests).forEach(function(k){ keys[k] = 1; });
+  TESTS.forEach(function(t){ if(SAFE_ID.test(t.key)) keys[t.key] = 1; });
+  P = blank();
+  Object.keys(keys).forEach(function(k){ P.tests[k] = emptyTest(); P.tests[k].resetAt = now; });
+  saveProgress();
+}
+var P = loadProgress();
+var SYNC = {state: 'device'};   // device | pending | on | off  (pending/on/off only in the claude.ai build)
+
+/* ---------- helpers ---------- */
+function esc(s){ return String(s == null ? '' : s).replace(/[&<>"']/g, function(c){
+  return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); }
+function shuffle(a){ for(var i=a.length-1;i>0;i--){ var j=Math.floor(Math.random()*(i+1)); var t=a[i]; a[i]=a[j]; a[j]=t; } return a; }
+function range(n){ var a=[]; for(var i=0;i<n;i++) a.push(i); return a; }
+function testByKey(k){ for(var i=0;i<TESTS.length;i++) if(TESTS[i].key===k) return TESTS[i]; return TESTS[0]; }
+function topicName(t, id){ for(var i=0;i<t.topics.length;i++) if(t.topics[i].id===id) return t.topics[i].name; return id; }
+function pct(a,b){ return b ? Math.round(a*100/b) : 0; }
+function tp(key){
+  if(!P.tests[key] || typeof P.tests[key] !== 'object') P.tests[key] = emptyTest();
+  var t = P.tests[key]; if(!t.q) t.q = {}; if(!Array.isArray(t.mocks)) t.mocks = [];
+  return t;
+}
+var lastStamp = 0;
+function stamp(){ var n = Date.now(); lastStamp = n > lastStamp ? n : lastStamp + 1; return lastStamp; }
+function record(key, qid, ok){
+  var t = tp(key);
+  var r = t.q[qid] || (t.q[qid] = {s:0, r:0, last:null, ts:0});
+  r.s++; if(ok) r.r++; r.last = ok ? 1 : 0; r.ts = stamp();
+}
+function mockId(){ return 'm' + Date.now().toString(36) + '-' + Math.random().toString(36).slice(2, 10); }
+function topicStats(test){
+  var t = tp(test.key), out = {};
+  test.topics.forEach(function(tt){ out[tt.id] = {seen:0, right:0, n:0}; });
+  test.questions.forEach(function(q){
+    var o = out[q.topic]; if(!o) return; o.n++;
+    var r = t.q[q.id]; if(r){ o.seen += r.s||0; o.right += r.r||0; }
+  });
+  return out;
+}
+function weakTopicIds(test){
+  var st = topicStats(test);
+  return test.topics.filter(function(tt){ var o=st[tt.id]; return o.seen>0 && o.right*100 < WEAK_PCT*o.seen; })
+                    .map(function(tt){ return tt.id; });
+}
+function weakQuestions(test){
+  var wt = weakTopicIds(test), t = tp(test.key);
+  return test.questions.filter(function(q){
+    var r = t.q[q.id];
+    return wt.indexOf(q.topic) >= 0 || (r && r.last === 0);
+  });
+}
+function anySeen(test){ var t=tp(test.key); return test.questions.some(function(q){ return t.q[q.id]; }); }
+function bestMock(test){
+  var m = tp(test.key).mocks, best = null;
+  m.forEach(function(x){ if(!best || x.pct > best.pct) best = x; });
+  return best;
+}
+var NO_SHUFFLE = /\b(all|none) of (the )?(above|these|them)\b|\bboth\b|\bneither\b/i;
+function makeItem(q){
+  var order = range(q.choices.length);
+  var fixed = q.choices.some(function(c){ return NO_SHUFFLE.test(c); });
+  if(!fixed) shuffle(order);
+  return {q:q, order:order, picked:null};
+}
+function pickedOriginal(item){ return item.picked == null ? null : item.order[item.picked]; }
+function isRight(item){ return pickedOriginal(item) === item.q.answer; }
+var LETTERS = 'ABCDEFGH';
+
+/* ---------- state ---------- */
+var S = {view:'home'};
+var studyReturn = null;   // {S:..., y:...} when the study guide was opened from a question
+var app = document.getElementById('app');
+var tabs = document.getElementById('tabs');
+
+function go(state, opts){
+  S = state; render(opts || {});
+}
+
+function render(opts){
+  var html = '';
+  switch(S.view){
+    case 'home': html = viewHome(); break;
+    case 'topics': html = viewTopics(); break;
+    case 'quiz': html = viewQuiz(); break;
+    case 'quizEnd': html = viewQuizEnd(); break;
+    case 'mockResult': html = viewMockResult(); break;
+    case 'study': html = viewStudy(); break;
+    case 'progress': html = viewProgress(); break;
+    case 'emptyWeak': html = viewEmptyWeak(); break;
+    default: html = viewHome();
+  }
+  app.innerHTML = html;
+  var tabView = {home:'home', topics:'home', study:'study', progress:'progress', emptyWeak:'home'}[S.view];
+  var showTabs = !!tabView && !(S.view === 'study' && studyReturn);
+  tabs.hidden = !showTabs;
+  document.body.classList.toggle('has-tabs', showTabs);
+  Array.prototype.forEach.call(tabs.querySelectorAll('.tab'), function(b){
+    if(b.getAttribute('data-tab') === tabView) b.setAttribute('aria-current','page'); else b.removeAttribute('aria-current');
+  });
+  var jumping = S.view === 'study' && !!S.anchor;
+  if(S.view === 'study') afterStudy(opts);
+  if(opts.scrollTo != null) window.scrollTo(0, opts.scrollTo);
+  else if(opts.focusFeedback){
+    // Bring the explanation and Next button into view, but never scroll the question itself off the top.
+    var nx = document.querySelector('[data-act=next]'), qt = document.querySelector('.qtext');
+    if(nx && qt){
+      var want = nx.getBoundingClientRect().bottom + 16 - window.innerHeight;
+      var limit = qt.getBoundingClientRect().top - 8;
+      var dy = Math.min(want, limit);
+      if(dy > 0) window.scrollBy(0, dy);
+    }
+  }
+  else if(!opts.keepScroll && !jumping) window.scrollTo(0, 0);
+}
+
+/* ---------- views ---------- */
+function storageNote(){
+  return (storageOK || (SYNC.state === 'on' && !SYNC.degraded)) ? '' : '<div class="notice">This browser is blocking saved data, so your progress will only last until you close this page.</div>';
+}
+function syncText(){
+  if(SYNC.state === 'on' && !SYNC.degraded) return 'Saved to your Claude account';
+  if(SYNC.state === 'on') return 'Saved on this device only (will try your Claude account again)';
+  if(!storageOK) return 'Not saved after you close this page';
+  if(SYNC.state === 'device') return 'Saved on this device';
+  if(SYNC.state === 'pending') return 'Saved on this device (checking your Claude account\u2026)';
+  return 'Saved on this device only';
+}
+function syncLine(){
+  return '<p class="syncline' + (SYNC.state === 'on' && !SYNC.degraded ? ' on' : '') + '" id="syncline" role="status"><span class="dot" aria-hidden="true"></span><span id="synctext">' + esc(syncText()) + '</span></p>';
+}
+function refreshStatus(){
+  var el = document.getElementById('syncline');
+  if(!el) return;
+  el.className = 'syncline' + (SYNC.state === 'on' && !SYNC.degraded ? ' on' : '');
+  document.getElementById('synctext').textContent = syncText();
+}
+
+function viewHome(){
+  var h = '<h1>CDL Study Kit</h1><p class="muted">Pick a test. Practice by topic, take a mock test, or drill your weak spots.</p>' + storageNote();
+  if(!TESTS.length) return h + '<div class="notice">No tests are loaded yet.</div>';
+  TESTS.forEach(function(t){
+    var best = bestMock(t), wt = weakTopicIds(t), wq = weakQuestions(t);
+    var bestTxt = best ? (best.pct + '% <span class="pill ' + (best.pass?'pass':'fail') + '">' + (best.pass?'PASS':'FAIL') + '</span>') : 'none taken yet';
+    var weakTxt = !anySeen(t) ? 'answer a few questions first'
+      : (wt.length ? wt.map(function(id){ return esc(topicName(t,id)); }).join(', ') : 'none right now');
+    h += '<section class="card">'
+      + '<h2>' + esc(t.title) + '</h2>'
+      + '<p class="muted small">' + t.questions.length + ' questions in the bank. The real test: ' + t.examLength + ' questions, pass at ' + t.passPct + '%.</p>'
+      + '<ul class="facts"><li><b>Best mock test:</b> ' + bestTxt + '</li><li><b>Weak topics:</b> ' + weakTxt + '</li></ul>'
+      + '<div class="stack">'
+      + '<button class="btn primary" data-act="practice" data-key="' + esc(t.key) + '">Practice by topic</button>'
+      + '<div class="grid2">'
+      + '<button class="btn" data-act="mock" data-key="' + esc(t.key) + '">Mock test</button>'
+      + '<button class="btn" data-act="weak" data-key="' + esc(t.key) + '">Weak spots' + (wq.length ? ' (' + wq.length + ')' : '') + '</button>'
+      + '</div>'
+      + '<div class="grid2">'
+      + '<button class="btn" data-act="study" data-key="' + esc(t.key) + '">Study guide</button>'
+      + '<button class="btn" data-act="tab" data-tab="progress">Topic scores</button>'
+      + '</div></div></section>';
+  });
+  return h;
+}
+
+function viewTopics(){
+  var t = testByKey(S.key), st = topicStats(t);
+  var h = '<button class="link" data-act="tab" data-tab="home">&larr; Back</button>'
+    + '<h1>Practice: ' + esc(t.title) + '</h1><p class="muted">Pick a topic. You get the answer and the reason right after each question.</p>'
+    + '<div class="stack">'
+    + '<button class="row" data-act="startPractice" data-key="' + esc(t.key) + '" data-topic="all"><span><b>All topics</b></span><span class="sub">' + t.questions.length + ' questions</span></button>';
+  t.topics.forEach(function(tt){
+    var o = st[tt.id]; if(!o.n) return;
+    var acc = o.seen ? pct(o.right, o.seen) + '% right' : 'not tried';
+    h += '<button class="row" data-act="startPractice" data-key="' + esc(t.key) + '" data-topic="' + esc(tt.id) + '"><span>' + esc(tt.name) + '</span><span class="sub">' + o.n + ' q &middot; ' + acc + '</span></button>';
+  });
+  return h + '</div>';
+}
+
+function explainBlock(item, showVerdict){
+  var q = item.q, ok = isRight(item);
+  var h = '<div class="explain" id="fb" aria-live="polite">';
+  if(showVerdict){
+    h += ok ? '<p class="verdict ok">&#10003; Correct</p>'
+            : '<p class="verdict no">&#10007; Not quite. The answer is: ' + esc(q.choices[q.answer]) + '</p>';
+  }
+  h += '<p>' + esc(q.why) + '</p>';
+  if(q.ref) h += '<p class="ref">Source: ' + esc(q.ref) + '</p>';
+  if(q.quote) h += '<blockquote>&ldquo;' + esc(q.quote) + '&rdquo;</blockquote>';
+  h += '<button class="link" data-act="guide" data-topic="' + esc(q.topic) + '">Read this in the study guide &rarr;</button>';
+  return h + '</div>';
+}
+
+function choiceButtons(item, mode){
+  var q = item.q, answered = item.picked != null, h = '<div class="choices">';
+  item.order.forEach(function(orig, disp){
+    var cls = 'choice', mark = '', dis = '';
+    if(mode === 'mock'){
+      if(item.picked === disp) cls += ' sel';
+    }else if(answered){
+      dis = ' disabled';
+      if(orig === q.answer){ cls += ' right'; mark = '<span class="mark" aria-label="right answer">&#10003;</span>'; }
+      else if(item.picked === disp){ cls += ' wrong'; mark = '<span class="mark" aria-label="your answer, wrong">&#10007;</span>'; }
+      else cls += ' dim';
+    }
+    h += '<button class="' + cls + '" data-act="pick" data-i="' + disp + '"' + dis
+      + (mode === 'mock' ? ' aria-pressed="' + (item.picked === disp) + '"' : '') + '>'
+      + '<span class="letter">' + LETTERS.charAt(disp) + '</span><span class="ctext">' + esc(q.choices[orig]) + '</span>' + mark + '</button>';
+  });
+  return h + '</div>';
+}
+
+function viewQuiz(){
+  var s = S.session, item = s.items[s.i], n = s.items.length, last = s.i === n - 1;
+  var h = '<div class="qbar"><button class="link" data-act="exit">&#10005; Exit</button><span class="label">' + esc(s.label) + '</span></div>'
+    + '<div class="meter" aria-hidden="true"><span style="width:' + pct(s.i + (item.picked!=null && s.mode!=='mock' ? 1 : 0), n) + '%"></span></div>'
+    + '<p class="count">Question ' + (s.i + 1) + ' of ' + n + '</p>'
+    + '<p class="qtext">' + esc(item.q.q) + '</p>'
+    + choiceButtons(item, s.mode === 'mock' ? 'mock' : 'practice');
+  if(s.mode === 'mock'){
+    h += '<div class="actions">'
+      + '<button class="btn primary" data-act="next"' + (item.picked == null ? ' disabled' : '') + '>' + (last ? 'Finish test' : 'Next question') + '</button>'
+      + (s.i > 0 ? '<button class="btn" data-act="prev">Previous question</button>' : '')
+      + '</div><p class="muted small">No answers are shown until you finish. You can go back and change answers.</p>';
+  }else if(item.picked != null){
+    h += explainBlock(item, true)
+      + '<div class="actions"><button class="btn primary" data-act="next">' + (last ? 'See my score' : 'Next question') + '</button></div>';
+  }
+  return h;
+}
+
+function viewQuizEnd(){
+  var s = S.session, n = s.items.length;
+  var h = '<h1>Done</h1><div class="card"><p class="qtext">You got ' + s.right + ' of ' + n + ' right (' + pct(s.right, n) + '%).</p>'
+    + '<p class="muted">' + esc(s.label) + '</p></div><div class="stack">'
+    + '<button class="btn primary" data-act="again">Go again</button>'
+    + '<button class="btn" data-act="weak" data-key="' + esc(s.key) + '">Drill my weak spots</button>'
+    + '<button class="btn" data-act="tab" data-tab="home">Back to tests</button></div>';
+  return h;
+}
+
+function viewMockResult(){
+  var r = S.result, t = testByKey(r.key);
+  var h = '<div class="result ' + (r.pass?'pass':'fail') + '"><p class="big">' + (r.pass?'PASS':'FAIL') + '</p>'
+    + '<p style="margin:8px 0 0">You scored <b>' + r.score + ' of ' + r.total + '</b> (' + r.pct + '%).<br>Passing is ' + t.passPct + '% (' + r.needed + ' of ' + r.total + ').</p></div>';
+  if(r.total < t.examLength) h += '<p class="muted small">The bank only has ' + r.total + ' questions so far, so this mock used all of them. The real test has ' + t.examLength + '.</p>';
+  if(r.missed.length){
+    h += '<h2>Questions you missed (' + r.missed.length + ')</h2>';
+    r.missed.forEach(function(item){
+      var q = item.q;
+      h += '<div class="miss"><p class="qtext">' + esc(q.q) + '</p>'
+        + '<div class="ans yours"><b>Your answer:</b> ' + esc(q.choices[pickedOriginal(item)]) + '</div>'
+        + '<div class="ans correct"><b>Right answer:</b> ' + esc(q.choices[q.answer]) + '</div>'
+        + explainBlock(item, false).replace(' id="fb" aria-live="polite"', '') + '</div>';
+    });
+  }else{
+    h += '<h2>No misses</h2><p>You got every question on this mock right.</p>';
+  }
+  h += '<div class="stack" style="margin-top:16px">'
+    + '<button class="btn primary" data-act="mock" data-key="' + esc(r.key) + '">Take another mock test</button>'
+    + '<button class="btn" data-act="weak" data-key="' + esc(r.key) + '">Drill my weak spots</button>'
+    + '<button class="btn" data-act="tab" data-tab="home">Back to tests</button></div>';
+  return h;
+}
+
+function viewEmptyWeak(){
+  var t = testByKey(S.key);
+  return '<button class="link" data-act="tab" data-tab="home">&larr; Back</button>'
+    + '<h1>No weak spots yet</h1>'
+    + '<p>Weak spots are topics where you are under ' + WEAK_PCT + '% right, plus any question you missed the last time you saw it.</p>'
+    + '<p class="muted">' + (anySeen(t) ? 'Right now nothing qualifies. Keep practicing or take a mock test.' : 'Answer some questions first, then come back.') + '</p>'
+    + '<div class="stack"><button class="btn primary" data-act="practice" data-key="' + esc(t.key) + '">Practice by topic</button>'
+    + '<button class="btn" data-act="mock" data-key="' + esc(t.key) + '">Mock test</button></div>';
+}
+
+function viewStudy(){
+  var t = testByKey(S.key), h = '';
+  if(studyReturn){
+    var lbl = studyReturn.S.view === 'mockResult' ? 'Back to my results' : 'Back to the question';
+    h += '<div class="returnbar"><button class="btn primary" data-act="back">&larr; ' + lbl + '</button></div>';
+  }
+  h += '<h1>Study guide</h1>';
+  if(TESTS.length > 1 && !studyReturn){
+    h += '<div class="seg" role="group" aria-label="Which test">';
+    TESTS.forEach(function(x){
+      h += '<button class="btn" data-act="study" data-key="' + esc(x.key) + '" aria-pressed="' + (x.key === t.key) + '">' + esc(x.short || x.title) + '</button>';
+    });
+    h += '</div>';
+  }
+  if(!t.guideHtml) return h + '<div class="notice">The study guide for ' + esc(t.title) + ' isn&rsquo;t written yet.</div>';
+  h += '<details class="jump"' + (S.anchor ? '' : ' open') + '><summary>Jump to a topic</summary><div class="stack" id="jumplist"></div></details>'
+    + '<div class="guide" id="guide">' + t.guideHtml + '</div>'
+    + '<div class="actions"><button class="btn" data-act="top">Back to top</button></div>';
+  return h;
+}
+
+function afterStudy(opts){
+  var t = testByKey(S.key), guide = document.getElementById('guide'), jl = document.getElementById('jumplist');
+  if(!guide) return;
+  Array.prototype.forEach.call(guide.querySelectorAll('table'), function(tb){
+    if(tb.parentNode.className === 'tablewrap') return;
+    var w = document.createElement('div'); w.className = 'tablewrap'; tb.parentNode.insertBefore(w, tb); w.appendChild(tb);
+  });
+  var items = [];
+  t.topics.forEach(function(tt){ if(document.getElementById(tt.id)) items.push({id:tt.id, name:tt.name}); });
+  if(!items.length){
+    Array.prototype.forEach.call(guide.querySelectorAll('h2[id]'), function(el){ items.push({id:el.id, name:el.textContent}); });
+  }
+  if(jl) jl.innerHTML = items.map(function(x){ return '<button class="link" data-act="jump" data-id="' + esc(x.id) + '">' + esc(x.name) + '</button>'; }).join('')
+    || '<p class="muted small" style="padding:0 4px">No topic headings found.</p>';
+  if(S.anchor){
+    var a = S.anchor; S.anchor = null;
+    jumpTo(a, false);
+  }
+}
+
+function jumpTo(id, smooth){
+  var el = document.getElementById(id);
+  if(!el){ window.scrollTo(0,0); return; }
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  el.scrollIntoView({behavior: (smooth && !reduce) ? 'smooth' : 'auto', block:'start'});
+  el.classList.remove('flash'); void el.offsetWidth; el.classList.add('flash');
+}
+
+function resetWhere(){ return SYNC.state === 'on' ? 'on every device signed in to your Claude account' : 'on this device'; }
+
+function viewProgress(){
+  var h = '<h1>Progress</h1>' + syncLine() + storageNote();
+  if(!TESTS.length) return h + '<div class="notice">No tests are loaded yet.</div>';
+  TESTS.forEach(function(t){
+    var st = topicStats(t), m = tp(t.key).mocks, best = bestMock(t);
+    h += '<section class="card"><h2>' + esc(t.title) + '</h2>';
+    if(m.length){
+      var lastM = m[m.length-1];
+      h += '<p class="small">Mock tests taken: <b>' + m.length + '</b>. Best: <b>' + best.pct + '%</b>. Last: <b>' + lastM.pct + '%</b> <span class="pill ' + (lastM.pass?'pass':'fail') + '">' + (lastM.pass?'PASS':'FAIL') + '</span></p>';
+    }else h += '<p class="small muted">No mock tests yet.</p>';
+    h += '<h3>Right answers by topic</h3><p class="small muted">Under ' + WEAK_PCT + '% counts as a weak spot.</p>';
+    t.topics.forEach(function(tt){
+      var o = st[tt.id]; if(!o.n) return;
+      var p = o.seen ? pct(o.right, o.seen) : 0, weak = o.seen && o.right*100 < WEAK_PCT*o.seen;
+      h += '<div class="topic"><div class="top"><span>' + esc(tt.name) + (weak ? ' <span class="weak-tag">WEAK</span>' : '') + '</span>'
+        + '<span>' + (o.seen ? o.right + ' of ' + o.seen + ' (' + p + '%)' : 'not tried yet') + '</span></div>'
+        + '<div class="bar" role="img" aria-label="' + esc(tt.name) + ': ' + (o.seen ? p + ' percent right' : 'not tried') + '"><span class="' + (weak?'weak':'strong') + '" style="width:' + p + '%"></span></div></div>';
+    });
+    h += '</section>';
+  });
+  h += '<h2>Start over</h2><p class="small muted">Clears every score, mock test and weak spot ' + resetWhere() + '. The questions and guides stay.</p>'
+    + '<button class="btn danger" data-act="reset">Reset my progress</button>';
+  return h;
+}
+
+/* ---------- sessions ---------- */
+function startSession(mode, key, questions, label, topic){
+  var items = shuffle(questions.slice()).map(makeItem);
+  go({view:'quiz', session:{mode:mode, key:key, label:label, topic:topic, items:items, i:0, right:0}});
+}
+function startPractice(key, topic){
+  var t = testByKey(key);
+  var qs = topic === 'all' ? t.questions : t.questions.filter(function(q){ return q.topic === topic; });
+  if(!qs.length) return go({view:'topics', key:key});
+  startSession('practice', key, qs, 'Practice · ' + (topic === 'all' ? 'All topics' : topicName(t, topic)), topic);
+}
+function startMock(key){
+  var t = testByKey(key);
+  var qs = shuffle(t.questions.slice()).slice(0, Math.min(t.examLength || t.questions.length, t.questions.length));
+  if(!qs.length) return go({view:'home'});
+  startSession('mock', key, qs, 'Mock test · ' + (t.short || t.title));
+}
+function startWeak(key){
+  var t = testByKey(key), qs = weakQuestions(t);
+  if(!qs.length) return go({view:'emptyWeak', key:key});
+  startSession('weak', key, qs, 'Weak spots · ' + (t.short || t.title));
+}
+function finishMock(){
+  var s = S.session, t = testByKey(s.key), score = 0, missed = [];
+  s.items.forEach(function(item){
+    var ok = isRight(item); if(ok) score++; else missed.push(item);
+    record(s.key, item.q.id, ok);
+  });
+  var total = s.items.length, p = pct(score, total), pass = score * 100 >= t.passPct * total;
+  tp(s.key).mocks.push({id: mockId(), t: Date.now(), score: score, total: total, pct: p, pass: pass});
+  saveProgress();
+  go({view:'mockResult', result:{key:s.key, score:score, total:total, pct:p, pass:pass, missed:missed, needed:Math.ceil(t.passPct * total / 100)}});
+}
+
+/* ---------- confirm dialog (in-page; never browser dialogs) ---------- */
+var modal = document.getElementById('modal'), modalYes = document.getElementById('modal-yes'), modalNo = document.getElementById('modal-no');
+var modalCb = null, modalReturnFocus = null;
+function confirmBox(title, msg, yesLabel, cb){
+  document.getElementById('modal-title').textContent = title;
+  document.getElementById('modal-msg').textContent = msg;
+  modalYes.textContent = yesLabel; modalCb = cb; modalReturnFocus = document.activeElement;
+  modal.hidden = false; modalNo.focus();
+}
+function closeModal(){ modal.hidden = true; modalCb = null; if(modalReturnFocus && modalReturnFocus.focus) try{ modalReturnFocus.focus(); }catch(e){} }
+modalYes.addEventListener('click', function(){ var cb = modalCb; closeModal(); if(cb) cb(); });
+modalNo.addEventListener('click', closeModal);
+modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && !modal.hidden) closeModal(); });
+
+/* ---------- actions ---------- */
+document.addEventListener('click', function(e){
+  var a = e.target.closest && e.target.closest('a[href^="#"]');
+  if(a && document.getElementById('guide') && document.getElementById('guide').contains(a)){
+    e.preventDefault(); jumpTo(decodeURIComponent(a.getAttribute('href').slice(1)), true); return;
+  }
+  var b = e.target.closest && e.target.closest('[data-act]');
+  if(!b || b.disabled || modal.contains(b)) return;
+  var act = b.getAttribute('data-act'), key = b.getAttribute('data-key'), s = S.session;
+  switch(act){
+    case 'tab':
+      studyReturn = null;
+      var tab = b.getAttribute('data-tab');
+      if(tab === 'study') go({view:'study', key:(S.key || (TESTS[0] && TESTS[0].key))});
+      else go({view:tab});
+      break;
+    case 'practice': go({view:'topics', key:key}); break;
+    case 'startPractice': startPractice(key, b.getAttribute('data-topic')); break;
+    case 'mock': startMock(key); break;
+    case 'weak': startWeak(key); break;
+    case 'study': studyReturn = null; go({view:'study', key:key}); break;
+    case 'again':
+      if(s.mode === 'weak') startWeak(s.key); else startPractice(s.key, s.topic || 'all');
+      break;
+    case 'pick':
+      var item = s.items[s.i], i = +b.getAttribute('data-i');
+      if(s.mode === 'mock'){ item.picked = i; render({keepScroll:true}); break; }
+      if(item.picked != null) break;
+      item.picked = i;
+      var ok = isRight(item); if(ok) s.right++;
+      record(s.key, item.q.id, ok); saveProgress();
+      render({focusFeedback:true});
+      break;
+    case 'next':
+      if(s.i < s.items.length - 1){ s.i++; render({}); }
+      else if(s.mode === 'mock') finishMock();
+      else go({view:'quizEnd', session:s});
+      break;
+    case 'prev': if(s.i > 0){ s.i--; render({}); } break;
+    case 'exit':
+      if(s.mode === 'mock'){
+        confirmBox('Leave this mock test?', 'Your answers on this mock test will not be scored or saved.', 'Leave test', function(){ go({view:'home'}); });
+      }else go({view:'home'});
+      break;
+    case 'guide':
+      studyReturn = {S:S, y:window.scrollY};
+      var k = (S.session && S.session.key) || (S.result && S.result.key);
+      go({view:'study', key:k, anchor:b.getAttribute('data-topic')});
+      break;
+    case 'back':
+      if(studyReturn){ var r = studyReturn; studyReturn = null; S = r.S; render({scrollTo:r.y}); }
+      break;
+    case 'jump':
+      jumpTo(b.getAttribute('data-id'), true);
+      break;
+    case 'top': window.scrollTo(0,0); break;
+    case 'reset':
+      confirmBox('Reset all progress?', 'This clears every score, mock test and weak spot ' + resetWhere() + '. It cannot be undone.', 'Yes, reset everything', function(){
+        clearProgress(); go({view:'progress'});
+      });
+      break;
+  }
+});
+
+document.getElementById('foot').textContent = 'Study kit built ' + (DATA.built || '') + '. Questions come from the Virginia Commercial Driver’s Manual; when in doubt, the manual wins. Unofficial study aid, not affiliated with the Virginia DMV.';
+
+/* ---------- views that can safely redraw when synced data arrives (never mid-question or mid-guide) ---------- */
+function refreshView(){
+  if({home:1, topics:1, progress:1, emptyWeak:1}[S.view]) render({keepScroll:true});
+  else refreshStatus();
+}
+
+/*@sync-begin*/
+/* ---------- claude.ai account sync (only in the claude.ai build) ----------
+   Progress always lives on the device first. When the page runs inside claude.ai, each test's
+   progress is also kept in one private document: data/users/<id>/progress-<testKey>.
+   Every save is read-merge-write, so a copy written by another device is never overwritten. */
+(function(){
+  var DEBOUNCE = 2000, TIMEOUT = 10000, PULL_GAP = 5000;
+  var db = null, uid = null, lastSynced = {}, timer = null, busy = false, again = null, lastPull = 0;
+  var TERMINAL = {invalid_argument:1, revoked:1, not_granted:1, capability_disabled:1, capability_removed:1, transform_error:1, quota_exceeded:1};
+
+  function keys(){
+    var ks = {};
+    TESTS.forEach(function(t){ ks[t.key] = 1; });
+    Object.keys(P.tests).forEach(function(k){ ks[k] = 1; });
+    return Object.keys(ks).filter(function(k){ return SAFE_ID.test(k) && SAFE_ID.test('progress-' + k); });
+  }
+  function ref(key){ return db.collection('data/users/' + uid).doc('progress-' + key); }   // 4 segments = a document
+  function retryOnce(fn){
+    return fn().catch(function(e){
+      if(e && (e.code === 'unavailable' || !e.code) && !(e instanceof TypeError)){
+        return new Promise(function(res){ setTimeout(res, 400 + Math.random() * 800); }).then(fn);
+      }
+      throw e;
+    });
+  }
+  function reconcile(key){
+    return retryOnce(function(){ return ref(key).get(); }).then(function(snap){
+      var remote = (snap && snap.exists && typeof snap.data === 'function') ? normTest(snap.data()) : null;
+      var local = normTest(P.tests[key]);
+      var merged = remote ? mergeTest(local, remote) : local;
+      var mj = JSON.stringify(merged), changedLocal = mj !== JSON.stringify(local);
+      if(changedLocal){ P.tests[key] = merged; saveLocal(); }
+      var write = (remote ? mj !== JSON.stringify(remote) : !testEmpty(merged));
+      var w = write ? retryOnce(function(){ return ref(key).set(JSON.parse(mj)); }) : Promise.resolve();
+      return w.then(function(){ lastSynced[key] = mj; return changedLocal; });
+    });
+  }
+  function fail(e){
+    var code = e && e.code;
+    if((e instanceof TypeError) || TERMINAL[code]){ SYNC.state = 'off'; db = null; }   // can't work this visit
+    else SYNC.degraded = true;                                                         // try again on the next change
+  }
+  // One pass over the tests, one document at a time, one write in flight at a time.
+  function run(all){
+    if(!db) return Promise.resolve();
+    if(busy){ again = (again === 'all' || all) ? 'all' : 'some'; return Promise.resolve(); }
+    busy = true;
+    var changed = false;
+    var todo = keys().filter(function(k){ return all || JSON.stringify(normTest(P.tests[k])) !== (lastSynced[k] || JSON.stringify(emptyTest())); });
+    var chain = todo.reduce(function(p, k){
+      return p.then(function(){ if(db) return reconcile(k).then(function(c){ changed = changed || c; }); });
+    }, Promise.resolve());
+    return chain.then(function(){ SYNC.degraded = false; if(db) SYNC.state = 'on'; }, fail).then(function(){
+      busy = false;
+      if(changed) refreshView(); else refreshStatus();
+      var a = again; again = null;
+      if(a) schedule(a === 'all' ? 0 : DEBOUNCE, a === 'all');
+    });
+  }
+  function schedule(ms, all){
+    if(!db) return;
+    clearTimeout(timer);
+    timer = setTimeout(function(){ timer = null; run(all); }, ms);
+  }
+  onProgressChange = function(){ schedule(DEBOUNCE, false); };
+
+  var c = window.claude;
+  if(!c || typeof c.use !== 'function'){ SYNC.state = 'off'; return; }
+  SYNC.state = 'pending';
+  var settled = false;
+  var timeout = setTimeout(function(){ if(!settled){ settled = true; SYNC.state = 'off'; refreshStatus(); } }, TIMEOUT);
+  function give(){ if(!settled){ settled = true; clearTimeout(timeout); } }
+  var both;
+  try{ both = Promise.all([c.use('user'), c.use('db')]); }catch(e){ both = Promise.resolve([null, null]); }
+  both.then(function(r){
+    var user = r && r[0], d = r && r[1];
+    if(!user || !d || typeof user.id !== 'function' || typeof d.collection !== 'function') return null;
+    return Promise.resolve(user.id()).then(function(id){
+      if(id == null || !SAFE_ID.test(String(id))) return null;
+      db = d; uid = String(id); return true;
+    });
+  }).then(function(ok){
+    if(!ok){ give(); SYNC.state = 'off'; refreshStatus(); return; }
+    // First load: merge every test's account copy with this device's, then upload anything new.
+    return run(true).then(function(){ give(); if(db) SYNC.state = 'on'; else SYNC.state = 'off'; refreshView(); });
+  }).catch(function(){ give(); SYNC.state = 'off'; db = null; refreshStatus(); });
+
+  document.addEventListener('visibilitychange', function(){
+    if(!db) return;
+    if(document.visibilityState === 'hidden'){
+      if(timer){ clearTimeout(timer); timer = null; run(false); }       // flush before the phone sleeps
+    }else if(Date.now() - lastPull > PULL_GAP){
+      lastPull = Date.now(); run(true);                                  // pick up answers from the other device
+    }
+  });
+  window.addEventListener('pagehide', function(){ if(db && timer){ clearTimeout(timer); timer = null; run(false); } });
+})();
+/*@sync-end*/
+
+/*@sw-begin*/
+/* ---------- offline support (only in the GitHub build) ---------- */
+if('serviceWorker' in navigator){
+  window.addEventListener('load', function(){
+    try{ var reg = navigator.serviceWorker.register('sw.js'); if(reg && reg.catch) reg.catch(function(){}); }catch(e){}
+  });
+}
+/*@sw-end*/
+
+render({});
+})();
+</script>
+</body>
+</html>

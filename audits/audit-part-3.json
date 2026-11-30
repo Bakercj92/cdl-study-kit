@@ -1,0 +1,194 @@
+{
+  "gk-301": {
+    "verdict": "FIX",
+    "defect": "why overstates: 'Coffee, cold water and fresh air might make you feel more awake' is not in the manual (manual mentions coffee and cold shower only in 'only time...' and coffee/fresh air only in a Test Your Knowledge item). Key, choices, quote, ref are correct.",
+    "correction": "{\"why\": \"Your liver clears alcohol at a fixed rate, so only time sobers you up. Coffee, a cold shower or fresh air won't lower your BAC.\"}",
+    "evidence": "2.22.1: 'This is a fixed rate, so only time, not black coffee or a cold shower, will sober you up.' (dmv60a offset 100000); TYK: 'Coffee and a little fresh air will help a drinker sober up. True or False?' (dmv60a offset 200000)"
+  },
+  "gk-302": {
+    "verdict": "PASS",
+    "defect": "",
+    "correction": "",
+    "evidence": "2.22.1 What Is a Drink?: 'One drink is 1.5 oz. of 80 proof liquor, 12 oz. of beer, or 5 oz. of table wine.' (dmv60a offset 200000)"
+  },
+  "gk-303": {
+    "verdict": "PASS",
+    "defect": "",
+    "correction": "",
+    "evidence": "2.22.2 Other Drugs: 'is permitted if the doctor informs the driver that it will not affect safe driving ability' (dmv60a offset 200000)"
+  },
+  "gk-304": {
+    "verdict": "PASS",
+    "defect": "",
+    "correction": "",
+    "evidence": "2.22.3 Illness: 'in case of an emergency, you may drive to the nearest place where you can safely stop' (dmv60a offset 200000)"
+  },
+  "gk-305": {
+    "verdict": "PASS",
+    "defect": "",
+    "correction": "",
+    "evidence": "2.23.2: 'On the driver's seat when out of the vehicle.'; also 'In a pouch on the driver's door' / 'In clear view within reach while driving.' (dmv60a offset 200000)"
+  },
+  "gk-306": {
+    "verdict": "PASS",
+    "defect": "",
+    "correction": "",
+    "evidence": "2.23.3: 'A placarded vehicle must have at least four identical placards.' 'They are put on the front, rear, and both sides.' 'Placards must be readable from all four directions.' (dmv60a offset 200000)"
+  },
+  "gk-307": {
+    "verdict": "PASS",
+    "defect": "",
+    "correction": "",
+    "evidence": "2.23.3: 'You can drive a vehicle that carries hazardous materials if it does not require placards.' ... 'To do so is a crime.' (dmv60a offset 200000)"
+  },
+  "gk-308": {
+    "verdict": "PASS",
+    "defect": "",
+    "correction": "",
+    "evidence": "2.23.3: 'Placards are used to warn others of hazardous materials.' 'Placards are signs put on the outside of a vehicle that identify the hazard class of the cargo.' (dmv60a offset 200000)"
+  },
+  "gk-309": {
+    "verdict": "PASS",
+    "defect": "",
+    "correction": "",
+    "evidence": "Fire table (Figures 2.20/2.21, referenced by 2.21.3 Fire Fighting: 'Figures 2.20 and 2.21 detail the type of fire extinguisher to use by class of fire'): 'B Gasoline, Oil, Grease, Other Greasy Liquids' / 'Extinguish by Smothering, Cooling or Heat Shielding using carbon Dioxide or Dry Chemicals'; 2.21.3: 'don't use water on ... a gasoline fire (it will spread the flames)' (dmv60a offset 100000 / dmv60a offset 200000)"
+  },
+  "gk-310": {
+    "verdict": "PASS",
+    "defect": "",
+    "correction": "",
+    "evidence": "Section 3 intro (unnumbered): 'Whether or not you load and secure the cargo yourself, you are responsible for:' (dmv60a offset 200000)"
+  },
+  "gk-311": {
+    "verdict": "PASS",
+    "defect": "",
+    "correction": "",
+    "evidence": "Section 3 intro: 'does not restrict your access to emergency equipment' (dmv60a offset 200000)"
+  },
+  "gk-312": {
+    "verdict": "PASS",
+    "defect": "",
+    "correction": "",
+    "evidence": "3.1 Inspecting Cargo: 'Inspect the cargo and its securing devices again within the first 50 miles after beginning a trip.' (dmv60a offset 200000)"
+  },
+  "gk-313": {
+    "verdict": "PASS",
+    "defect": "",
+    "correction": "",
+    "evidence": "3.1: 'After you have driven for 3 hours or 150 miles.' 'After every break you take during driving.' (dmv60a offset 200000)"
+  },
+  "gk-314": {
+    "verdict": "PASS",
+    "defect": "",
+    "correction": "",
+    "evidence": "3.2.2 Legal Weight Limits: 'During bad weather or in mountains, it may not be safe to operate at legal maximum weights.' (dmv60a offset 200000). Annotation: why's 'harder to slow and control' is a loose paraphrase of 3.2.2 'Overloading can have bad effects on steering, braking, and speed control.'"
+  },
+  "gk-315": {
+    "verdict": "PASS",
+    "defect": "",
+    "correction": "",
+    "evidence": "3.2.4 Balance the Weight: 'can make the steering axle weight too light to steer safely'; 'Too much weight on the steering axle can cause hard steering.' (dmv60a offset 200000)"
+  },
+  "gk-316": {
+    "verdict": "PASS",
+    "defect": "",
+    "correction": "",
+    "evidence": "3.2.3 Don't Be Top-heavy: 'Put the heaviest parts of the cargo under the lightest parts.'; 'more likely to tip over' / 'most dangerous in curves' (dmv60a offset 200000)"
+  },
+  "gk-317": {
+    "verdict": "PASS",
+    "defect": "",
+    "correction": "",
+    "evidence": "3.3.2 Cargo Tie-down: 'No matter how small the cargo, it should have at least two tie-downs.' (dmv60a offset 200000)"
+  },
+  "gk-318": {
+    "verdict": "PASS",
+    "defect": "",
+    "correction": "",
+    "evidence": "3.3.2: 'Cargo should have at least one tie-down for each ten feet of cargo.' (dmv60a offset 200000)"
+  },
+  "gk-319": {
+    "verdict": "PASS",
+    "defect": "",
+    "correction": "",
+    "evidence": "3.3.2: 'the aggregate working load limit of any securement system ... must be at least one-half times the weight of the article or group of articles.' (dmv60a offset 200000)"
+  },
+  "gk-320": {
+    "verdict": "PASS",
+    "defect": "",
+    "correction": "",
+    "evidence": "3.3.4 Covering Cargo: 'To protect people from spilled cargo.' 'To protect the cargo from weather.' (dmv60a offset 200000)"
+  },
+  "gk-321": {
+    "verdict": "PASS",
+    "defect": "",
+    "correction": "",
+    "evidence": "3.3.5 Sealed and Containerized Loads: 'You cannot inspect sealed loads, but you should check that you don't exceed gross weight and axle weight limits.' (dmv60a offset 200000)"
+  },
+  "gk-322": {
+    "verdict": "PASS",
+    "defect": "",
+    "correction": "",
+    "evidence": "3.3.3 Header Boards: 'Front-end header boards (\"headache racks\") protect you from your cargo in case of a crash or emergency stop.' (dmv60a offset 200000)"
+  },
+  "gk-323": {
+    "verdict": "PASS",
+    "defect": "",
+    "correction": "",
+    "evidence": "3.4.3 Livestock: 'With less than a full load, use false bulkheads to keep livestock bunched together.' 'livestock can lean on curves' (dmv60a offset 200000)"
+  },
+  "gk-324": {
+    "verdict": "PASS",
+    "defect": "",
+    "correction": "",
+    "evidence": "Commercial Learner's Permit: 'Your permit will be valid for one year.' (dmv60v (VA Supplement))"
+  },
+  "gk-325": {
+    "verdict": "FIX",
+    "defect": "Wrong ref: the 14-day sentence is under the Supplement's 'CDL Endorsements' heading, not 'Commercial Learner's Permit'. Key, quote and why are correct.",
+    "correction": "{\"ref\": \"VA Supplement: CDL Endorsements\"}",
+    "evidence": "CDL Endorsements: 'If you have never held a CDL, you will be required to obtain and hold a commercial learner's permit for a minimum of 14 days and you may be required to complete entry-level driver training before taking the road skills test(s).' (dmv60v (VA Supplement))"
+  },
+  "gk-326": {
+    "verdict": "PASS",
+    "defect": "",
+    "correction": "",
+    "evidence": "Commercial Learner's Permit: 'only when a person licensed to drive the same type of vehicle is with you.' (dmv60v (VA Supplement))"
+  },
+  "gk-327": {
+    "verdict": "FIX",
+    "defect": "why overstates: says under-21 drivers 'get' a K restriction; Supplement says they 'may be issued' one. Key/quote/ref correct.",
+    "correction": "{\"why\": \"You can hold a CDL at 18, but you must be at least 21 to drive across state lines. Under 21 you may be issued a K restriction, which limits you to Virginia.\"}",
+    "evidence": "CDL Age Requirements: 'You must be at least 18 years of age to hold a CDL.' 'you may be issued a CDL with a \"K\" restriction.' 'valid only in Virginia.' (dmv60v (VA Supplement))"
+  },
+  "gk-328": {
+    "verdict": "FIX",
+    "defect": "Second defensible answer: choice 2 'More than 26,001 lb' — a towed unit over 26,001 lb is also over 10,000 lb, so that combination IS Class A; a test-taker could defend it. Replace with a clearly wrong threshold.",
+    "correction": "{\"choices\": [\"More than 10,000 lb\", \"10,000 lb or less\", \"More than 5,000 lb\", \"Any weight at all\"], \"answer\": 0}",
+    "evidence": "Class A: 'Any combination of vehicles with a gross combination weight rating of 26,001 pounds or more' 'if the vehicle(s) being towed have a GVWR of more than 10,000 pounds.' (dmv60v (VA Supplement))"
+  },
+  "gk-329": {
+    "verdict": "PASS",
+    "defect": "",
+    "correction": "",
+    "evidence": "CDL Endorsements: T 'Permits you to drive a double or triple trailer.'; H/N/X descriptions match why (dmv60v (VA Supplement))"
+  },
+  "gk-330": {
+    "verdict": "PASS",
+    "defect": "",
+    "correction": "",
+    "evidence": "CDL Restrictions: 'L You may not operate a vehicle with Full Air or Air over Hydraulic brakes.'; removal: 'you must take the air brakes knowledge test.' 'You also must take the road test in a vehicle equipped with Full Air or Air over Hydraulic brakes.' Distractors = B, K, E codes (dmv60v (VA Supplement))"
+  },
+  "gk-331": {
+    "verdict": "PASS",
+    "defect": "",
+    "correction": "",
+    "evidence": "Vision Standards: '20/40 or better vision in each eye with or without corrective lenses'; '140 degrees or better horizontal vision.' (dmv60v (VA Supplement))"
+  },
+  "gk-332": {
+    "verdict": "PASS",
+    "defect": "",
+    "correction": "",
+    "evidence": "ELDT: 'Obtain a Class A or Class B commercial driver's license for the first time'; ELDT Exemptions: 'Individuals who already hold a CDL, unless they are upgrading...'; CDL not required for 'vehicles operated by persons only for personal use, such as recreational vehicles and rental moving vans.' (dmv60v (VA Supplement))"
+  }
+}

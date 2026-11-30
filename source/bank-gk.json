@@ -1,0 +1,2587 @@
+{
+ "test": "gk",
+ "title": "General Knowledge",
+ "passPct": 80,
+ "examLength": 50,
+ "topics": [
+  {
+   "id": "licensing",
+   "name": "CDL basics: classes, endorsements, permits, tests",
+   "refs": "1.1, 1.2, 1.4, VA Supplement"
+  },
+  {
+   "id": "disqualifications",
+   "name": "Disqualifications and violations",
+   "refs": "1.3"
+  },
+  {
+   "id": "inspection",
+   "name": "Vehicle inspection",
+   "refs": "2.1"
+  },
+  {
+   "id": "basic-control",
+   "name": "Basic control: accelerating, steering, stopping, backing",
+   "refs": "2.2"
+  },
+  {
+   "id": "shifting",
+   "name": "Shifting gears and retarders",
+   "refs": "2.3"
+  },
+  {
+   "id": "seeing-communicating",
+   "name": "Seeing and communicating",
+   "refs": "2.4, 2.5"
+  },
+  {
+   "id": "speed",
+   "name": "Controlling speed and stopping distance",
+   "refs": "2.6"
+  },
+  {
+   "id": "space",
+   "name": "Managing space",
+   "refs": "2.7"
+  },
+  {
+   "id": "hazards",
+   "name": "Hazards, distracted and aggressive drivers",
+   "refs": "2.8, 2.9, 2.10"
+  },
+  {
+   "id": "conditions",
+   "name": "Night, fog, winter and hot weather",
+   "refs": "2.11 to 2.14"
+  },
+  {
+   "id": "rail-crossings",
+   "name": "Railroad crossings",
+   "refs": "2.15"
+  },
+  {
+   "id": "mountain",
+   "name": "Mountain driving and downgrades",
+   "refs": "2.16"
+  },
+  {
+   "id": "emergencies",
+   "name": "Emergencies, ABS and skids",
+   "refs": "2.17 to 2.19"
+  },
+  {
+   "id": "crashes-fires",
+   "name": "Crashes and fires",
+   "refs": "2.20, 2.21"
+  },
+  {
+   "id": "alcohol-hazmat",
+   "name": "Alcohol, drugs, illness, hazmat basics",
+   "refs": "2.22, 2.23"
+  },
+  {
+   "id": "cargo",
+   "name": "Transporting cargo safely",
+   "refs": "Section 3"
+  }
+ ],
+ "questions": [
+  {
+   "id": "gk-101",
+   "topic": "licensing",
+   "ref": "Manual 1 intro",
+   "q": "A single vehicle needs a CDL if its gross vehicle weight rating (GVWR) is at least how much?",
+   "choices": [
+    "10,001 pounds",
+    "16,001 pounds",
+    "26,001 pounds",
+    "33,001 pounds"
+   ],
+   "answer": 2,
+   "why": "26,001 pounds is the magic number for a single vehicle. At or above that GVWR, you need a CDL.",
+   "quote": "Any single vehicle with a gross vehicle weight rating (GVWR) of 26,001 pounds or more.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-102",
+   "topic": "licensing",
+   "ref": "Manual 1 intro",
+   "q": "A combination with a GCWR of 26,001 pounds or more is Class A only if the towed vehicle's GVWR is more than how many pounds?",
+   "choices": [
+    "5,000 pounds",
+    "10,000 pounds",
+    "16,000 pounds",
+    "26,000 pounds"
+   ],
+   "answer": 1,
+   "why": "It takes both: a combination with a GCWR of 26,001 pounds or more is Class A when what you tow is rated over 10,000 pounds.",
+   "quote": "falls in Group A provided the GVWR of the vehicle(s) being towed is more than 10,000 pounds",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-103",
+   "topic": "licensing",
+   "ref": "Manual 1 intro",
+   "q": "A vehicle needs a CDL if it is designed to carry how many passengers?",
+   "choices": [
+    "9 or more, not counting the driver",
+    "12 or more, including the driver",
+    "15 or more, not counting the driver",
+    "16 or more, including the driver"
+   ],
+   "answer": 3,
+   "why": "The line is 16 people, and the driver counts as one of them.",
+   "quote": "A vehicle designed to transport 16 or more passengers (including the driver).",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-104",
+   "topic": "licensing",
+   "ref": "Manual 1 intro",
+   "q": "The tank (N) endorsement applies to tanks with an individual capacity of more than ___ gallons and a total capacity of 1,000 gallons or more.",
+   "choices": [
+    "119 gallons",
+    "250 gallons",
+    "500 gallons",
+    "1,000 gallons"
+   ],
+   "answer": 0,
+   "why": "Each tank has to hold more than 119 gallons, and all of them together 1,000 gallons or more.",
+   "quote": "individual rated capacity of more than 119 gallons and an aggregate rated capacity of 1,000 gallons or more",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-105",
+   "topic": "licensing",
+   "ref": "Manual 1 intro",
+   "q": "Which endorsements are the only ones that may be added to a Commercial Learner's Permit (CLP)?",
+   "choices": [
+    "H, N and T",
+    "P, S and N",
+    "T, X and H",
+    "H, P and S"
+   ],
+   "answer": 1,
+   "why": "Only Passenger, School bus and Tank can go on a permit. Hazmat, doubles/triples and X wait until you hold the actual CDL.",
+   "quote": "The only endorsements that may be added to a Commercial Learner's Permit (CLP) are:",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-106",
+   "topic": "licensing",
+   "ref": "Manual 1.4",
+   "q": "You are convicted of a traffic violation (not parking). How long do you have to tell your employer?",
+   "choices": [
+    "24 hours",
+    "2 business days",
+    "10 days",
+    "30 days"
+   ],
+   "answer": 3,
+   "why": "Any traffic conviction except parking has to be reported to your employer within 30 days.",
+   "quote": "You must notify your employer within 30 days of conviction for any traffic violations (except parking).",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-107",
+   "topic": "licensing",
+   "ref": "Manual 1.4",
+   "q": "Your license is suspended, revoked or canceled. How soon must you notify your employer?",
+   "choices": [
+    "Within 2 business days",
+    "Within 10 days",
+    "Within 30 days",
+    "At your next annual review"
+   ],
+   "answer": 0,
+   "why": "Losing your license is urgent: your employer has to hear about it within two business days.",
+   "quote": "You must notify your employer within two business days if your license is suspended, revoked, or canceled",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-108",
+   "topic": "licensing",
+   "ref": "Virginia Supplement: CDL Endorsements",
+   "q": "In Virginia, how long must you hold your commercial learner's permit before you can take the CDL skills test?",
+   "choices": [
+    "7 days",
+    "14 days",
+    "30 days",
+    "6 months"
+   ],
+   "answer": 1,
+   "why": "Virginia requires at least 14 days with your permit before the skills (road) test.",
+   "quote": "you will be required to obtain and hold a commercial learner's permit for a minimum of 14 days",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-109",
+   "topic": "licensing",
+   "ref": "Virginia Supplement: CDL Age Requirements",
+   "q": "In Virginia, you can hold a CDL at 18. How old must you be to drive a commercial vehicle across state lines?",
+   "choices": [
+    "18",
+    "19",
+    "21",
+    "25"
+   ],
+   "answer": 2,
+   "why": "Interstate driving needs you to be at least 21. Under 21, you get a CDL limited to Virginia.",
+   "quote": "you must be a commercial driver at least 21 years of age to drive across state lines",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-110",
+   "topic": "licensing",
+   "ref": "Virginia Supplement: Testing",
+   "q": "How often may you take the CDL knowledge exam(s) in Virginia?",
+   "choices": [
+    "Once per business day",
+    "Once per week",
+    "Once every 14 days",
+    "Twice per business day"
+   ],
+   "answer": 0,
+   "why": "If you fail, you can come back the next business day, but not twice in one day.",
+   "quote": "You may take the CDL knowledge exam(s) only once per business day.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-111",
+   "topic": "disqualifications",
+   "ref": "Manual 1.3.2",
+   "q": "It is illegal to operate a commercial vehicle if your blood alcohol concentration (BAC) is at or above:",
+   "choices": [
+    ".02%",
+    ".04%",
+    ".08%",
+    ".10%"
+   ],
+   "answer": 1,
+   "why": "For anyone driving a CMV, a BAC of .04% or more is illegal. Even a detectable amount under .04% puts you out of service for 24 hours.",
+   "quote": "It is illegal to operate a CMV if your blood alcohol concentration (BAC) is .04% or more.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-112",
+   "topic": "disqualifications",
+   "ref": "Manual 1.3.2",
+   "q": "If you have any detectable amount of alcohol under .04% while driving a CMV, what happens?",
+   "choices": [
+    "Nothing, since you are under the limit",
+    "A written warning",
+    "You are put out of service for 24 hours",
+    "You lose your CDL for 60 days"
+   ],
+   "answer": 2,
+   "why": "Even a trace of alcohol below .04% gets you parked out of service for 24 hours.",
+   "quote": "You will be put out-of-service for 24 hours if you have any detectable amount of alcohol under .04%.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-113",
+   "topic": "disqualifications",
+   "ref": "Manual 1.3.2",
+   "q": "For a first offense of leaving the scene of an accident involving a CMV (not hauling hazmat), you lose your CDL for at least:",
+   "choices": [
+    "60 days",
+    "6 months",
+    "1 year",
+    "3 years"
+   ],
+   "answer": 2,
+   "why": "Leaving the scene is on the list of first offenses that cost you your CDL for at least one year.",
+   "quote": "You will lose your CDL for at least one year for a first offense for:",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-114",
+   "topic": "disqualifications",
+   "ref": "Manual 1.3.2",
+   "q": "If a major first offense (such as driving under the influence) happens while you drive a placarded hazmat vehicle, you lose your CDL for at least:",
+   "choices": [
+    "1 year",
+    "2 years",
+    "3 years",
+    "Life"
+   ],
+   "answer": 2,
+   "why": "The penalty jumps from one year to at least three years when you were hauling placarded hazmat.",
+   "quote": "You will lose your CDL for at least three years if the offense occurs while you are operating a CMV",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-115",
+   "topic": "disqualifications",
+   "ref": "Manual 1.3.2",
+   "q": "What happens if you commit a second major offense, such as a second CMV DUI?",
+   "choices": [
+    "You lose your CDL for 1 year",
+    "You lose your CDL for 3 years",
+    "You lose your CDL for 5 years",
+    "You lose your CDL for life"
+   ],
+   "answer": 3,
+   "why": "A second major offense means a lifetime loss of your CDL.",
+   "quote": "You will lose your CDL for life for a second offense.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-116",
+   "topic": "disqualifications",
+   "ref": "Manual 1.3.3",
+   "q": "Speeding counts as a \"serious traffic violation\" when you go how far over the posted limit?",
+   "choices": [
+    "5 mph or more",
+    "10 mph or more",
+    "15 mph or more",
+    "20 mph or more"
+   ],
+   "answer": 2,
+   "why": "Excessive speeding means 15 mph or more over the posted limit.",
+   "quote": "excessive speeding (15 mph or more above the posted limit)",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-117",
+   "topic": "disqualifications",
+   "ref": "Manual 1.3.3",
+   "q": "Two serious traffic violations within a three-year period will disqualify you for at least:",
+   "choices": [
+    "30 days",
+    "60 days",
+    "90 days",
+    "120 days"
+   ],
+   "answer": 1,
+   "why": "Two serious violations in three years cost at least 60 days. Three or more cost at least 120.",
+   "quote": "For at least 60 days if you have committed two serious traffic violations within a three-year period",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-118",
+   "topic": "disqualifications",
+   "ref": "Manual 1.3.4",
+   "q": "Your first violation of an out-of-service order disqualifies you for at least:",
+   "choices": [
+    "24 hours",
+    "30 days",
+    "90 days",
+    "1 year"
+   ],
+   "answer": 2,
+   "why": "Driving when you've been ordered out of service costs at least 90 days the first time.",
+   "quote": "For at least 90 days if you have committed your first violation of an out-of-service order.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-119",
+   "topic": "inspection",
+   "ref": "Manual 2.1.1",
+   "q": "What is the most important reason for doing a vehicle inspection?",
+   "choices": [
+    "To avoid a fine",
+    "Because the carrier asks you to",
+    "To keep the vehicle clean",
+    "Safety"
+   ],
+   "answer": 3,
+   "why": "The law requires it too, but the manual is clear that safety comes first.",
+   "quote": "Safety is the most important reason you inspect your vehicle",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-120",
+   "topic": "inspection",
+   "ref": "Manual 2.1.3",
+   "q": "What is the minimum tread depth for tires?",
+   "choices": [
+    "4/32 inch on front tires, 2/32 inch on other tires",
+    "2/32 inch on front tires, 4/32 inch on other tires",
+    "4/32 inch on all tires",
+    "6/32 inch on front tires, 4/32 inch on other tires"
+   ],
+   "answer": 0,
+   "why": "Steer tires need more tread: 4/32 inch in every major groove. All the others need 2/32 inch.",
+   "quote": "You need at least 4/32-inch tread depth in every major groove on front tires.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-121",
+   "topic": "inspection",
+   "ref": "Manual 2.1.3",
+   "q": "How much steering wheel play is too much?",
+   "choices": [
+    "More than 5 degrees",
+    "More than 10 degrees",
+    "More than 20 degrees",
+    "More than 30 degrees"
+   ],
+   "answer": 1,
+   "why": "More than 10 degrees of free play means the steering has a problem and can make the truck hard to control.",
+   "quote": "Steering wheel play of more than 10 degrees",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-122",
+   "topic": "inspection",
+   "ref": "Manual 2.1.3",
+   "q": "How many missing leaves in a leaf spring will put the vehicle out of service?",
+   "choices": [
+    "Any one leaf",
+    "One-fourth or more",
+    "One-half or more",
+    "Three-quarters or more"
+   ],
+   "answer": 1,
+   "why": "If a quarter or more of the leaves are gone, inspectors will put the vehicle out of service.",
+   "quote": "If one-fourth or more are missing, it will put the vehicle \"out of service\"",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-123",
+   "topic": "inspection",
+   "ref": "Manual 2.1.3",
+   "q": "How many red reflective triangles should you carry?",
+   "choices": [
+    "Two",
+    "Three",
+    "Four",
+    "Six"
+   ],
+   "answer": 1,
+   "why": "You need three reflective triangles. The alternatives the manual allows are at least 6 fuses or 3 liquid-burning flares.",
+   "quote": "three reflective triangles or at least 6 fuses or 3 liquid burning flares",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-124",
+   "topic": "inspection",
+   "ref": "Manual 2.1.3",
+   "q": "Which three kinds of emergency equipment must your vehicle have?",
+   "choices": [
+    "Warning devices, tire-changing equipment, and a first-aid kit",
+    "Fire extinguisher, tire chains, and an accident reporting kit",
+    "Fire extinguisher, spare electrical fuses (unless it has circuit breakers), and warning devices",
+    "Spare fuses, tire chains, and a list of emergency phone numbers"
+   ],
+   "answer": 2,
+   "why": "The required three are a fire extinguisher, spare fuses (skip these if you have circuit breakers), and warning devices for a parked vehicle.",
+   "quote": "Spare electrical fuses (unless equipped with circuit breakers).",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-125",
+   "topic": "inspection",
+   "ref": "Manual 2.1.3",
+   "q": "You notice rust around the wheel nuts. What might that mean?",
+   "choices": [
+    "The wheel was recently changed",
+    "Nothing. It is normal surface rust",
+    "The hub is low on oil",
+    "The nuts may be loose"
+   ],
+   "answer": 3,
+   "why": "Rust streaks around the nuts often mean they're loose, so check that they're tight.",
+   "quote": "Rust around wheel nuts may mean the nuts are loose--check tightness.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-126",
+   "topic": "inspection",
+   "ref": "Manual 2.1.5 Step 7",
+   "q": "How do you test hydraulic brakes for leaks?",
+   "choices": [
+    "Pump the pedal 3 times, then hold it down for 5 seconds. The pedal should not move",
+    "Press the pedal once and hold it for 1 minute",
+    "Pump the pedal until it is firm, then release",
+    "Drive at 5 mph and stop hard"
+   ],
+   "answer": 0,
+   "why": "Three pumps, then hold for five seconds. If the pedal sinks, there may be a leak.",
+   "quote": "hold for five seconds. The pedal should not move.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-127",
+   "topic": "inspection",
+   "ref": "Manual 2.1.5 Step 3",
+   "q": "In a vehicle with air brakes, air pressure should build from 50 to 90 psi within:",
+   "choices": [
+    "30 seconds",
+    "1 minute",
+    "3 minutes",
+    "10 minutes"
+   ],
+   "answer": 2,
+   "why": "During the in-cab gauge check, air pressure should climb from 50 to 90 psi in 3 minutes or less, then keep building to governor cut-out (usually around 120 to 140 psi).",
+   "quote": "Pressure should build from 50 to 90 psi within 3 minutes",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-128",
+   "topic": "inspection",
+   "ref": "Manual 2.1.5 Step 5",
+   "q": "During the walk-around, what color should the parking, clearance and identification lights on the front of the vehicle be?",
+   "choices": [
+    "Red",
+    "White",
+    "Amber",
+    "Blue"
+   ],
+   "answer": 2,
+   "why": "Lights at the front are amber. Red belongs at the rear.",
+   "quote": "Parking, clearance, and identification lights clean, operating, and proper color (amber at front).",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-129",
+   "topic": "inspection",
+   "ref": "Manual 2.1.6",
+   "q": "When must you check your cargo securement during a trip?",
+   "choices": [
+    "Only at the start of the trip",
+    "Within the first 50 miles, then every 150 miles or every 3 hours, whichever comes first",
+    "Within the first 100 miles, then every 250 miles",
+    "Within the first 75 miles, then every 200 miles or every 4 hours, whichever comes first"
+   ],
+   "answer": 1,
+   "why": "Check your cargo and its tie-downs within the first 50 miles, then every 150 miles or every 3 hours, whichever comes first, to keep the load secure.",
+   "quote": "must inspect the securement of the cargo within the first 50 miles of a trip",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-130",
+   "topic": "inspection",
+   "ref": "Manual 2.1.7",
+   "q": "How long should you keep a copy of your after-trip inspection report in the vehicle?",
+   "choices": [
+    "1 day",
+    "1 week",
+    "30 days",
+    "Until the next inspection"
+   ],
+   "answer": 0,
+   "why": "Keep it in the vehicle for one day so the next driver can see any problems you found.",
+   "quote": "Keep a copy of your report in the vehicle for one day.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-131",
+   "topic": "basic-control",
+   "ref": "Manual 2.2.4",
+   "q": "Why should you back toward the driver's side?",
+   "choices": [
+    "It uses less fuel",
+    "It is required by law",
+    "It is easier on the tires",
+    "So you can see better"
+   ],
+   "answer": 3,
+   "why": "From the driver's side you can look out the window and see where you're going. Backing to the right is much more dangerous.",
+   "quote": "Back to the driver's side so that you can see better.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-132",
+   "topic": "basic-control",
+   "ref": "Manual 2.2.4",
+   "q": "What is the most important hand signal you and your backing helper should agree on?",
+   "choices": [
+    "Turn left",
+    "Turn right",
+    "Stop",
+    "Go faster"
+   ],
+   "answer": 2,
+   "why": "Above all, both of you need to know the signal for \"stop.\"",
+   "quote": "Agree on a signal for \"stop.\"",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-133",
+   "topic": "basic-control",
+   "ref": "Manual 2.2.4",
+   "q": "When backing, which gear should you use?",
+   "choices": [
+    "The lowest reverse gear",
+    "The highest reverse gear",
+    "Neutral, letting the vehicle roll",
+    "Any gear, as long as you go slowly"
+   ],
+   "answer": 0,
+   "why": "The lowest reverse gear makes it easier to correct steering mistakes, and you can stop quickly if you need to.",
+   "quote": "Use the lowest reverse gear.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-134",
+   "topic": "basic-control",
+   "ref": "Manual 2.2.1",
+   "q": "You're stopped on a hill with a manual transmission. How do you start moving without rolling back?",
+   "choices": [
+    "Release the brake, then quickly engage the clutch",
+    "Turn the wheels toward the curb and let the vehicle roll",
+    "Shift to neutral and rev the engine first",
+    "Partly engage the clutch before you take your right foot off the brake"
+   ],
+   "answer": 3,
+   "why": "Get the clutch partly engaged and pulling before your foot leaves the brake, so the truck never rolls back. Use the parking brake if you need to.",
+   "quote": "partly engage the clutch before you take your right foot off the brake.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-135",
+   "topic": "basic-control",
+   "ref": "Manual 2.2.1",
+   "q": "When pulling a trailer, rough acceleration can:",
+   "choices": [
+    "Damage the coupling",
+    "Improve traction",
+    "Cool the brakes",
+    "Save fuel"
+   ],
+   "answer": 0,
+   "why": "Jerky starts shock the connection between tractor and trailer, so speed up smoothly and gradually.",
+   "quote": "When pulling a trailer, rough acceleration can damage the coupling.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-136",
+   "topic": "basic-control",
+   "ref": "Manual 2.2.1",
+   "q": "You're pulling away on a slippery road and the drive wheels begin to spin. What should you do?",
+   "choices": [
+    "Give it more gas",
+    "Brake hard",
+    "Take your foot off the accelerator",
+    "Turn the steering wheel quickly"
+   ],
+   "answer": 2,
+   "why": "Spinning means too much power for the traction. Ease off the accelerator.",
+   "quote": "If the drive wheels begin to spin, take your foot off the accelerator.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-137",
+   "topic": "basic-control",
+   "ref": "Manual 2.2.2",
+   "q": "How should you hold the steering wheel?",
+   "choices": [
+    "With both hands together at the bottom",
+    "With one hand at the top",
+    "Firmly with both hands, on opposite sides of the wheel",
+    "Loosely, so you can react quickly"
+   ],
+   "answer": 2,
+   "why": "If you hit a curb or a pothole, the wheel can pull away from your hands unless you hold it firmly with both hands.",
+   "quote": "Your hands should be on opposite sides of the wheel.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-138",
+   "topic": "basic-control",
+   "ref": "Manual 2.2.3",
+   "q": "When stopping a vehicle with a manual transmission, when should you push in the clutch?",
+   "choices": [
+    "As soon as you start braking",
+    "When the engine is close to idle",
+    "After the vehicle has fully stopped",
+    "You don't need to use the clutch"
+   ],
+   "answer": 1,
+   "why": "Brake first, and push the clutch in once the engine slows to near idle.",
+   "quote": "If you have a manual transmission, push the clutch in when the engine is close to idle.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-139",
+   "topic": "shifting",
+   "ref": "Manual 2.3.1",
+   "q": "What are the two ways of knowing when to shift?",
+   "choices": [
+    "Oil pressure and coolant temperature",
+    "Fuel gauge and air pressure",
+    "Engine speed (rpm) and road speed (mph)",
+    "Time and distance"
+   ],
+   "answer": 2,
+   "why": "You can shift by watching the tachometer (rpm) or by learning which road speeds each gear is good for.",
+   "quote": "There are two ways of knowing when to shift: Use Engine Speed (rpm). Use Road Speed (mph).",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-140",
+   "topic": "shifting",
+   "ref": "Manual 2.3.1",
+   "q": "What are the two special situations where you should downshift?",
+   "choices": [
+    "Before starting down a hill and before entering a curve",
+    "After entering a curve and at the bottom of a hill",
+    "When passing and when merging",
+    "At every stop sign and traffic light"
+   ],
+   "answer": 0,
+   "why": "Downshift before the hill and before the curve, never in the middle of them.",
+   "quote": "Downshift before starting down the hill.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-141",
+   "topic": "shifting",
+   "ref": "Manual 2.3.1",
+   "q": "Which gear should you be in before going down a hill?",
+   "choices": [
+    "The highest gear, to save fuel",
+    "The same gear you would use to climb it",
+    "Usually a lower gear than you would need to climb the same hill",
+    "Neutral, to coast"
+   ],
+   "answer": 2,
+   "why": "Going down usually takes a lower gear than going up, so the engine does the braking and your brakes don't overheat.",
+   "quote": "Make sure you are in a low enough gear, usually lower than the gear required to climb the same hill.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-142",
+   "topic": "shifting",
+   "ref": "Manual 2.3.1",
+   "q": "Most heavy vehicles with unsynchronized manual transmissions require which shifting method?",
+   "choices": [
+    "Single clutching",
+    "Double clutching",
+    "Float shifting only",
+    "No clutch at all"
+   ],
+   "answer": 1,
+   "why": "Unsynchronized transmissions need double clutching. Synchronized ones don't.",
+   "quote": "Most heavy vehicles with unsynchronized manual transmissions require double clutching to change gears.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-143",
+   "topic": "shifting",
+   "ref": "Manual 2.3.3",
+   "q": "With an automatic transmission, what should you do before going down a grade?",
+   "choices": [
+    "Shift to neutral",
+    "Select a low range for more engine braking",
+    "Leave it in drive and use the brakes",
+    "Turn off the engine"
+   ],
+   "answer": 1,
+   "why": "A low range keeps the transmission from upshifting, so the engine helps hold your speed down the grade.",
+   "quote": "You can select a low range to get greater engine braking when going down grades.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-144",
+   "topic": "shifting",
+   "ref": "Manual 2.3.4",
+   "q": "True or false: retarders keep you from skidding when the road is slippery.",
+   "choices": [
+    "True",
+    "False"
+   ],
+   "answer": 1,
+   "why": "False. On poor traction a retarder can make the drive wheels skid, so turn it off when the road is wet, icy or snowy.",
+   "quote": "you should turn the retarder off whenever the road is wet, icy, or snow covered.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-145",
+   "topic": "seeing-communicating",
+   "ref": "Manual 2.4.1",
+   "q": "How far ahead do most good drivers look?",
+   "choices": [
+    "3 to 5 seconds",
+    "6 to 8 seconds",
+    "12 to 15 seconds",
+    "30 seconds"
+   ],
+   "answer": 2,
+   "why": "Looking 12 to 15 seconds ahead gives you time to spot trouble early instead of stopping short or swerving.",
+   "quote": "Most good drivers look at least 12 to 15 seconds ahead.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-146",
+   "topic": "seeing-communicating",
+   "ref": "Manual 2.4.1",
+   "q": "At highway speeds, looking 12 to 15 seconds ahead means looking about how far down the road?",
+   "choices": [
+    "One block",
+    "100 feet",
+    "A quarter of a mile",
+    "One mile"
+   ],
+   "answer": 2,
+   "why": "At highway speed, 12 to 15 seconds covers about a quarter mile. At low speed it's about a block.",
+   "quote": "At highway speeds it's about a quarter of a mile.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-147",
+   "topic": "seeing-communicating",
+   "ref": "Manual 2.4.2",
+   "q": "Things you see in a convex (curved) mirror:",
+   "choices": [
+    "Look larger and closer than they really are",
+    "Appear upside down",
+    "Look exactly as they really are",
+    "Look smaller and farther away than they really are"
+   ],
+   "answer": 3,
+   "why": "Convex mirrors show a wider area, but they make things look smaller and farther away than they are.",
+   "quote": "Things also seem farther away than they really are.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-148",
+   "topic": "seeing-communicating",
+   "ref": "Manual 2.4.2",
+   "q": "Mirror adjustment can only be checked accurately when:",
+   "choices": [
+    "The trailer(s) are straight",
+    "You are making a turn",
+    "The vehicle is moving at highway speed",
+    "It is dark outside"
+   ],
+   "answer": 0,
+   "why": "Set and check your mirrors with the rig straight, before the trip starts.",
+   "quote": "can only be checked accurately when the trailer(s) are straight.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-149",
+   "topic": "seeing-communicating",
+   "ref": "Manual 2.5.1",
+   "q": "A car behind you wants to pass, and you can see the road ahead is clear. What should you do?",
+   "choices": [
+    "Wave them past",
+    "Flash your right turn signal to tell them it's safe",
+    "Tap your horn to let them know",
+    "Don't signal them to pass"
+   ],
+   "answer": 3,
+   "why": "Don't signal others that it's safe to pass. If something goes wrong, you could be blamed.",
+   "quote": "Some drivers try to help out others by signaling when it is safe to pass. You should not do this.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-150",
+   "topic": "seeing-communicating",
+   "ref": "Manual 2.5.2",
+   "q": "When you stop on the side of the road, how soon must you put out your emergency warning devices?",
+   "choices": [
+    "Within 5 minutes",
+    "Within 10 minutes",
+    "Within 30 minutes",
+    "Only if you stop for more than an hour"
+   ],
+   "answer": 1,
+   "why": "Turn on your four-way flashers right away and get your triangles out within 10 minutes.",
+   "quote": "you must put out your emergency warning devices within ten minutes.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-151",
+   "topic": "seeing-communicating",
+   "ref": "Manual 2.5.2",
+   "q": "You're stopped on a one-way or divided highway. Where should you place your warning triangles?",
+   "choices": [
+    "10, 100 and 200 feet toward approaching traffic",
+    "50, 100 and 150 feet behind the vehicle",
+    "One 100 feet ahead and two 100 feet behind",
+    "All three 500 feet behind the vehicle"
+   ],
+   "answer": 0,
+   "why": "On a divided or one-way road, all the traffic comes from behind, so all three go back toward it: 10, 100 and 200 feet.",
+   "quote": "10 feet, 100 feet, and 200 feet toward the approaching traffic",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-152",
+   "topic": "seeing-communicating",
+   "ref": "Manual 2.5.2",
+   "q": "You're stopped on a two-lane road carrying traffic in both directions. Where do the warning devices go?",
+   "choices": [
+    "All three behind the vehicle at 10, 100 and 200 feet",
+    "Within 10 feet of a front or rear corner, plus 100 feet behind and 100 feet ahead",
+    "One 50 feet ahead and two 50 feet behind",
+    "On the roof of the cab"
+   ],
+   "answer": 1,
+   "why": "With traffic from both sides, warn both directions: one near the vehicle's corner, one 100 feet behind and one 100 feet ahead.",
+   "quote": "100 feet behind and ahead of the vehicle",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-153",
+   "topic": "speed",
+   "ref": "Manual 2.6.1",
+   "q": "What three things add up to total stopping distance?",
+   "choices": [
+    "Following distance + braking distance + skid distance",
+    "Speed + weight + road surface",
+    "Perception distance + reaction distance + braking distance",
+    "Reaction distance + coasting distance + braking distance"
+   ],
+   "answer": 2,
+   "why": "First your brain notices the hazard, then your foot reacts, then the brakes have to stop the truck. Add all three.",
+   "quote": "Perception Distance + Reaction Distance + Braking Distance = Total Stopping Distance",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-154",
+   "topic": "speed",
+   "ref": "Manual 2.6.1",
+   "q": "At 55 mph on dry pavement with good brakes, about how far will your vehicle travel before it stops (total stopping distance)?",
+   "choices": [
+    "At least 142 feet",
+    "At least 216 feet",
+    "At least 300 feet",
+    "At least 419 feet"
+   ],
+   "answer": 3,
+   "why": "142 feet to notice, 61 feet to react and about 216 feet to brake add up to at least 419 feet.",
+   "quote": "At 55 mph, your vehicle will travel a minimum of 419 feet.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-155",
+   "topic": "speed",
+   "ref": "Manual 2.6.1",
+   "q": "If you double your speed (say from 20 to 40 mph), your braking distance becomes about:",
+   "choices": [
+    "The same",
+    "Twice as long",
+    "Four times as long",
+    "Eight times as long"
+   ],
+   "answer": 2,
+   "why": "Double the speed means four times the braking distance and four times the impact.",
+   "quote": "The braking distance is also 4 times longer.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-156",
+   "topic": "speed",
+   "ref": "Manual 2.6.1",
+   "q": "True or false: empty trucks have the best braking.",
+   "choices": [
+    "True",
+    "False"
+   ],
+   "answer": 1,
+   "why": "False. Empty trucks have less traction, so they need more room to stop.",
+   "quote": "Empty trucks require greater stopping distances because an empty vehicle has less traction.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-157",
+   "topic": "speed",
+   "ref": "Manual 2.6.2",
+   "q": "On a wet road, you should reduce your speed by about:",
+   "choices": [
+    "One-tenth",
+    "One-third",
+    "One-half",
+    "Two-thirds"
+   ],
+   "answer": 1,
+   "why": "Cut speed by about a third on wet roads, for example from 55 down to about 35 mph.",
+   "quote": "Reduce speed by about one-third (e.g., slow from 55 to about 35 mph) on a wet road.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-158",
+   "topic": "speed",
+   "ref": "Manual 2.6.2",
+   "q": "On packed snow, you should reduce your speed by:",
+   "choices": [
+    "About one-tenth",
+    "About one-quarter",
+    "About one-third",
+    "A half or more"
+   ],
+   "answer": 3,
+   "why": "Packed snow calls for cutting your speed in half or more. On ice, slow to a crawl and get off the road when it's safe.",
+   "quote": "On packed snow, reduce speed by a half, or more.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-159",
+   "topic": "speed",
+   "ref": "Manual 2.6.2",
+   "q": "If there is a lot of water on the road, hydroplaning can happen at speeds as low as:",
+   "choices": [
+    "15 mph",
+    "30 mph",
+    "45 mph",
+    "55 mph"
+   ],
+   "answer": 1,
+   "why": "With enough water, tires can ride up on it as low as 30 mph, and worn tread or low tire pressure make it more likely.",
+   "quote": "Hydroplaning can occur at speeds as low as 30 mph if there is a lot of water.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-160",
+   "topic": "speed",
+   "ref": "Manual 2.6.2",
+   "q": "Your vehicle starts to hydroplane. What should you do?",
+   "choices": [
+    "Brake hard to slow down",
+    "Speed up to get through the water",
+    "Steer sharply toward the shoulder",
+    "Release the accelerator and push in the clutch"
+   ],
+   "answer": 3,
+   "why": "Get off the gas and push in the clutch so the wheels can turn freely and grip again. Don't use the brakes.",
+   "quote": "You can regain control by releasing the accelerator and pushing in the clutch.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-161",
+   "topic": "speed",
+   "ref": "Manual 2.6.2",
+   "q": "What is \"black ice\"?",
+   "choices": [
+    "Ice mixed with dirt and oil",
+    "A thin layer of ice clear enough to see the road through, which makes the road look wet",
+    "Thick ice that forms only on bridges",
+    "Snow that has been packed down by traffic"
+   ],
+   "answer": 1,
+   "why": "Black ice is so thin and clear the road just looks wet. If it's below freezing and the road looks wet, suspect it.",
+   "quote": "Black ice is a thin layer that is clear enough that you can see the road underneath it.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-162",
+   "topic": "speed",
+   "ref": "Manual 2.6.3",
+   "q": "When should you slow down for a curve?",
+   "choices": [
+    "Before you enter the curve",
+    "In the middle of the curve",
+    "As you exit the curve",
+    "Only if the curve has a posted speed"
+   ],
+   "answer": 0,
+   "why": "Slow down before the curve. Braking in the curve makes it easier to lock the wheels and skid.",
+   "quote": "Braking in a curve is dangerous because it is easier to lock the wheels and cause a skid.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-201",
+   "topic": "space",
+   "ref": "Manual 2.7.1",
+   "q": "Below 40 mph, how much following distance should you leave?",
+   "choices": [
+    "1 second for every 20 feet of vehicle length",
+    "1 second for every 10 feet of vehicle length",
+    "2 seconds, no matter how long your vehicle is",
+    "1 second for every 5 feet of vehicle length"
+   ],
+   "answer": 1,
+   "why": "The rule of thumb is one second per 10 feet of your rig's length. A 40-foot vehicle needs 4 seconds.",
+   "quote": "you need at least one second for each 10 feet of vehicle length at speeds below 40 mph.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-202",
+   "topic": "space",
+   "ref": "Manual 2.7.1",
+   "q": "You're driving a 30-foot vehicle at 55 mph. How many seconds of following distance should you allow?",
+   "choices": [
+    "4 seconds",
+    "5 seconds",
+    "3 seconds",
+    "6 seconds"
+   ],
+   "answer": 0,
+   "why": "30 feet means 3 seconds, and because you're over 40 mph you add 1 more second, so 4.",
+   "quote": "At greater speeds, you must add 1 second for safety.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-203",
+   "topic": "space",
+   "ref": "Manual 2.7.2",
+   "q": "You should decrease your following distance if somebody is following you too closely.",
+   "choices": [
+    "True",
+    "False"
+   ],
+   "answer": 1,
+   "why": "False. Open up more room ahead so you can slow gradually if you need to, and so the tailgater can get around you.",
+   "quote": "Increase your following distance.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-204",
+   "topic": "space",
+   "ref": "Manual 2.7.2",
+   "q": "Someone is tailgating you. Which of these is the right move?",
+   "choices": [
+    "Signal early and slow down very gradually",
+    "Speed up to open a gap",
+    "Flash your brake lights to warn them off",
+    "Turn on your taillights so they back off"
+   ],
+   "answer": 0,
+   "why": "Give them plenty of warning and slow down smoothly. Light tricks and speeding up just make things more dangerous.",
+   "quote": "signal early, and reduce speed very gradually.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-205",
+   "topic": "space",
+   "ref": "Manual 2.7.3",
+   "q": "What's the safest way to handle the space to your sides?",
+   "choices": [
+    "Pace the vehicle next to you so it can see you",
+    "Stay centered in your lane and avoid driving alongside others",
+    "Drive close to the right edge of your lane",
+    "Drift toward whichever side has more room"
+   ],
+   "answer": 1,
+   "why": "A truck fills most of a lane. Stay centered, and don't ride next to other vehicles: they might change lanes into you, or box you in when you need to move over.",
+   "quote": "avoid driving alongside others.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-206",
+   "topic": "space",
+   "ref": "Manual 2.7.4",
+   "q": "You made it under a low bridge with a full load. On the way back you're empty. What should you know?",
+   "choices": [
+    "You may not fit, because an empty van sits higher than a loaded one",
+    "You're fine as long as the posted height is higher than your trailer",
+    "You'll have even more room, because an empty trailer sits lower",
+    "Load makes no difference to height"
+   ],
+   "answer": 0,
+   "why": "Clearing a bridge with a load doesn't mean you'll clear it empty, because an empty van sits higher. If you aren't sure you'll make it, take another route.",
+   "quote": "An empty van is higher than a loaded one.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-207",
+   "topic": "space",
+   "ref": "Manual 2.7.4",
+   "q": "Why shouldn't you fully trust the height posted on a bridge or overpass?",
+   "choices": [
+    "Repaving or packed snow may have cut the clearance since it was posted",
+    "The signs are only for cars",
+    "Heights are always posted 2 feet too low",
+    "Posted heights only apply at night"
+   ],
+   "answer": 0,
+   "why": "New pavement or packed snow raises the road surface, which shrinks the real clearance. If you aren't sure you'll fit, take another route.",
+   "quote": "Re-paving or packed snow may have reduced the clearances since the heights were posted.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-208",
+   "topic": "space",
+   "ref": "Manual 2.7.6",
+   "q": "You're making a right turn and need extra room. How should you do it?",
+   "choices": [
+    "Swing wide to the left before you start the turn",
+    "Back up partway through the turn to get a better angle",
+    "Turn wide as you complete the turn, keeping the rear close to the curb",
+    "Start the turn from the left lane"
+   ],
+   "answer": 2,
+   "why": "Swinging left first invites the driver behind you to slip by on your right. Keep the back of the rig near the curb and use the extra room at the end of the turn.",
+   "quote": "turn wide as you complete the turn.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-209",
+   "topic": "space",
+   "ref": "Manual 2.7.6",
+   "q": "There are two left-turn lanes. Which one should you use?",
+   "choices": [
+    "The left-hand (inside) lane",
+    "Whichever is shorter",
+    "Straddle both lanes",
+    "The right-hand (outside) lane"
+   ],
+   "answer": 3,
+   "why": "Use the right-hand one. If you start in the inside lane you may have to swing right to make the turn, and drivers on your left are easier to see.",
+   "quote": "always take the right turn lane.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-210",
+   "topic": "space",
+   "ref": "Manual 2.7.7",
+   "q": "Compared with a car, what does a heavy truck need when entering or crossing traffic?",
+   "choices": [
+    "A smaller gap, because you're easier to see",
+    "No gap; other traffic must yield to trucks",
+    "A much larger gap, because it accelerates slowly",
+    "About the same gap as a car"
+   ],
+   "answer": 2,
+   "why": "Trucks speed up slowly, especially when loaded, so you need a much bigger opening and must be sure you can get all the way across.",
+   "quote": "you may need a much larger gap to enter traffic than you would in a car.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-211",
+   "topic": "hazards",
+   "ref": "Manual 2.8.1",
+   "q": "What is a hazard?",
+   "choices": [
+    "Any situation where two vehicles are about to collide",
+    "Any posted warning sign",
+    "Any road condition or other road user that is a possible danger",
+    "Any vehicle with its four-way flashers on"
+   ],
+   "answer": 2,
+   "why": "A hazard is a possible danger. Once it actually starts happening (like a car cutting in front of you) it becomes an emergency.",
+   "quote": "A hazard is any road condition or other road user (driver, bicyclist, pedestrian) that is a possible danger.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-212",
+   "topic": "hazards",
+   "ref": "Manual 2.8.3",
+   "q": "You can see the back end of a van backing out, but you can't see its driver. What should you assume?",
+   "choices": [
+    "The driver will wait for you to pass",
+    "The driver can see you in the mirrors",
+    "The driver can't see you",
+    "The van is parked"
+   ],
+   "answer": 2,
+   "why": "If you can't see the driver, the driver can't see you. Be ready to stop.",
+   "quote": "If you only can see the rear or front end of a vehicle but not the driver, then he or she can't see you.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-213",
+   "topic": "hazards",
+   "ref": "Manual 2.8.3",
+   "q": "Which of these is a clue that a driver may be drunk or sleepy?",
+   "choices": [
+    "Dimming headlights for oncoming traffic",
+    "Signaling well before a turn",
+    "Keeping a steady speed in the right lane",
+    "An open window in cold weather"
+   ],
+   "answer": 3,
+   "why": "The manual lists an open window in cold weather as a clue, along with weaving and stopping at the wrong time, like at a green light.",
+   "quote": "Open window in cold weather.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-214",
+   "topic": "hazards",
+   "ref": "Manual 2.8.2",
+   "q": "What should you know about the posted speed on a freeway off-ramp?",
+   "choices": [
+    "It's a minimum speed",
+    "It only applies in bad weather",
+    "It may be safe for cars but too fast for large or heavily loaded vehicles",
+    "It's set for the heaviest trucks"
+   ],
+   "answer": 2,
+   "why": "Posted ramp speeds may be safe for cars but not for big or heavily loaded rigs. Get slow enough before you reach the curved part, especially on ramps that go downhill and turn at the same time.",
+   "quote": "these speeds may be safe for automobiles, but may not be safe for larger vehicles or heavily loaded vehicles.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-215",
+   "topic": "hazards",
+   "ref": "Manual 2.9.4",
+   "q": "You're convicted a second time within 3 years of using a hand-held phone while driving a CMV. How long are you disqualified?",
+   "choices": [
+    "60 days",
+    "120 days",
+    "1 year",
+    "30 days"
+   ],
+   "answer": 0,
+   "why": "A second offense within 3 years is 60 days. Three or more within 3 years is 120 days.",
+   "quote": "Disqualification is 60 days for the second offense within 3 years",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-216",
+   "topic": "hazards",
+   "ref": "Manual 2.9.4",
+   "q": "Under the federal rule, which of these counts as illegal hand-held phone use while driving a CMV?",
+   "choices": [
+    "Calling 911 in an emergency",
+    "Listening to the radio",
+    "Dialing a number by pressing more than one button",
+    "Using a hands-free phone mounted close to you"
+   ],
+   "answer": 2,
+   "why": "Pressing more than a single button to dial counts as hand-held use. A hands-free phone located close to you is allowed, and there's an emergency exception for reaching police or emergency services.",
+   "quote": "dialing a mobile telephone by pressing more than a single button",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-217",
+   "topic": "hazards",
+   "ref": "Manual 2.9.5",
+   "q": "On average, how long does texting take a driver's eyes off the road?",
+   "choices": [
+    "About 8 seconds",
+    "About 4.6 seconds",
+    "About 2 seconds",
+    "About 3.8 seconds"
+   ],
+   "answer": 1,
+   "why": "About 4.6 seconds. At 55 mph that's 371 feet, the length of a football field, driven blind. (3.8 seconds is the figure for dialing a phone.)",
+   "quote": "an average of 4.6 seconds",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-218",
+   "topic": "hazards",
+   "ref": "Manual 2.9.7",
+   "q": "Which of these is a sign that another driver is distracted?",
+   "choices": [
+    "Keeping a steady following distance",
+    "Signaling well before changing lanes",
+    "Traveling at inconsistent speeds",
+    "Driving with headlights on in daytime"
+   ],
+   "answer": 2,
+   "why": "Speeding up and slowing down for no reason, drifting within or over the lane lines, and fiddling with phones or food are all clues. Give them plenty of room.",
+   "quote": "Vehicles traveling at inconsistent speeds.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-219",
+   "topic": "hazards",
+   "ref": "Manual 2.10.1",
+   "q": "What's the difference between aggressive driving and road rage?",
+   "choices": [
+    "Road rage only happens on highways",
+    "Road rage is driving with the intent of doing harm to others; aggressive driving is selfish, bold or pushy driving",
+    "They mean the same thing",
+    "Aggressive driving is a crime; road rage is not"
+   ],
+   "answer": 1,
+   "why": "Aggressive driving is pushy, me-first driving. Road rage goes further: it means trying to hurt someone.",
+   "quote": "Road rage is operating a motor vehicle with the intent of doing harm to others",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-220",
+   "topic": "hazards",
+   "ref": "Manual 2.10.3",
+   "q": "An aggressive driver is coming up on you. What should you do first?",
+   "choices": [
+    "Hold your lane so they can't cut in",
+    "Speed up to stay ahead of them",
+    "Make eye contact so they know you see them",
+    "Make every attempt to get out of their way"
+   ],
+   "answer": 3,
+   "why": "Put your pride aside and let them go. Don't challenge them, avoid eye contact, and report them to police if you can do it safely.",
+   "quote": "First and foremost, make every attempt to get out of their way.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-221",
+   "topic": "conditions",
+   "ref": "Manual 2.11.5",
+   "q": "At night, when should you dim your high beams?",
+   "choices": [
+    "Within 1,000 feet of any vehicle",
+    "Within 250 feet of an oncoming vehicle only",
+    "Only when the other driver flashes their lights at you",
+    "Within 500 feet of an oncoming vehicle, and when following another vehicle within 500 feet"
+   ],
+   "answer": 3,
+   "why": "Dim for oncoming traffic within 500 feet, and also when you're within 500 feet behind someone.",
+   "quote": "Dim your lights within 500 feet of an oncoming vehicle and when following another vehicle within 500 feet.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-222",
+   "topic": "conditions",
+   "ref": "Manual 2.11.5",
+   "q": "You should use low beams whenever you can.",
+   "choices": [
+    "True",
+    "False"
+   ],
+   "answer": 1,
+   "why": "False. Use high beams whenever it's safe and legal. Low beams only let you see about 250 feet ahead, so always using them is a mistake.",
+   "quote": "Use high beams when it is safe and legal to do so.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-223",
+   "topic": "conditions",
+   "ref": "Manual 2.11.2",
+   "q": "According to the manual, what is the only safe cure for drowsiness?",
+   "choices": [
+    "Coffee or an energy drink",
+    "Getting off the road and getting some sleep",
+    "Driving faster to finish the trip sooner",
+    "Turning up the radio"
+   ],
+   "answer": 1,
+   "why": "Caffeine only helps for a few hours. The real fix is sleep: stop for the night or take a 15 to 20 minute nap.",
+   "quote": "If you are drowsy, the only safe cure is to get off the road and get some sleep.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-224",
+   "topic": "conditions",
+   "ref": "Manual 2.12",
+   "q": "You have to drive in fog. Which lights should you use?",
+   "choices": [
+    "High beams, to see as far as possible",
+    "No lights during the day",
+    "Low beams and fog lights, even in daytime",
+    "Parking lights only"
+   ],
+   "answer": 2,
+   "why": "Use low beams and fog lights for the best visibility, turn on your 4-way flashers, and slow down before you enter the fog. Better yet, pull off until it clears.",
+   "quote": "Use low-beam headlights and fog lights for best visibility even in daytime",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-225",
+   "topic": "conditions",
+   "ref": "Manual 2.13.1",
+   "q": "What is the minimum tread depth for the front tires?",
+   "choices": [
+    "6/32 inch in every major groove",
+    "1/32 inch in every major groove",
+    "2/32 inch in every major groove",
+    "4/32 inch in every major groove"
+   ],
+   "answer": 3,
+   "why": "Front tires need at least 4/32 inch. All other tires need at least 2/32 inch. Use a gauge to check.",
+   "quote": "You must have at least 4/32 inch tread depth in every major groove on front tires",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-226",
+   "topic": "conditions",
+   "ref": "Manual 2.13.2",
+   "q": "On a cold, wet day, what's a sign that ice has formed on the road?",
+   "choices": [
+    "The road looks darker",
+    "Traffic speeds up",
+    "Other vehicles stop throwing up spray",
+    "Your engine temperature drops"
+   ],
+   "answer": 2,
+   "why": "When the cars around you stop kicking up spray, the water has frozen. Ice on your mirrors or wipers is another warning.",
+   "quote": "A lack of spray from other vehicles indicates ice has formed on the road.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-227",
+   "topic": "conditions",
+   "ref": "Manual 2.13.2",
+   "q": "You've just driven through deep standing water. How do you dry out your brakes?",
+   "choices": [
+    "Apply heavy brake pressure and throttle at the same time",
+    "Coast in neutral until they air-dry",
+    "Pump them hard several times at highway speed",
+    "Keep light pressure on the brakes for a short distance to heat and dry them"
+   ],
+   "answer": 3,
+   "why": "Light, steady brake pressure for a short distance heats the brakes and dries them. Then make a test stop when it's safe.",
+   "quote": "maintain light pressure on the brakes for a short distance to heat them up and dry them out.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-228",
+   "topic": "conditions",
+   "ref": "Manual 2.14.1",
+   "q": "You should let air out of hot tires so the pressure goes back to normal.",
+   "choices": [
+    "True",
+    "False"
+   ],
+   "answer": 1,
+   "why": "False. Pressure rises as tires heat up. If you let air out, they'll be underinflated once they cool.",
+   "quote": "Do not let air out or the pressure will be too low when the tires cool off.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-229",
+   "topic": "conditions",
+   "ref": "Manual 2.14.1",
+   "q": "You can safely remove the radiator cap as long as the engine isn't overheated.",
+   "choices": [
+    "True",
+    "False"
+   ],
+   "answer": 1,
+   "why": "False. Never open the radiator cap or any pressurized part until the system has cooled. Steam and boiling water can spray out and burn you badly.",
+   "quote": "Never remove the radiator cap or any part of the pressurized system until the system has cooled.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-230",
+   "topic": "conditions",
+   "ref": "Manual 2.14.1",
+   "q": "In very hot weather, how often should you inspect your tires?",
+   "choices": [
+    "Every 30 minutes or 25 miles",
+    "Every 2 hours or 100 miles",
+    "Every 4 hours or 200 miles",
+    "Only at the pre-trip inspection"
+   ],
+   "answer": 1,
+   "why": "Heat builds tire pressure and raises the risk of a blowout or fire, so check every 2 hours or 100 miles. If a tire is too hot to touch, stay stopped until it cools.",
+   "quote": "Inspect the tires every two hours or every 100 miles when driving in very hot weather.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-231",
+   "topic": "rail-crossings",
+   "ref": "Manual 2.15.5",
+   "q": "How long does it take a typical tractor-trailer to clear a double track?",
+   "choices": [
+    "About 10 seconds",
+    "More than 15 seconds",
+    "About 8 seconds",
+    "About 5 seconds"
+   ],
+   "answer": 1,
+   "why": "A single track takes at least 14 seconds and a double track more than 15. Be sure you can get all the way across before you start.",
+   "quote": "more than 15 seconds to clear a double track.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-232",
+   "topic": "rail-crossings",
+   "ref": "Manual 2.15.2",
+   "q": "If there's no stop line, how far from the nearest rail must a required stop be made?",
+   "choices": [
+    "5 to 25 feet",
+    "10 to 40 feet",
+    "50 to 100 feet",
+    "15 to 50 feet"
+   ],
+   "answer": 3,
+   "why": "No closer than 15 feet and no farther than 50 feet from the nearest rail of the nearest track.",
+   "quote": "must stop no closer than 15 feet or more than 50 feet from the nearest rail of the nearest track.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-233",
+   "topic": "rail-crossings",
+   "ref": "Manual 2.15.2",
+   "q": "What does the advance warning sign before a public railroad crossing look like?",
+   "choices": [
+    "White X-shaped crossbuck",
+    "Round, black on yellow",
+    "Orange diamond",
+    "Red octagon"
+   ],
+   "answer": 1,
+   "why": "The round, black-on-yellow sign comes before the crossing. It tells you to slow down, look, listen, and be ready to stop if a train is coming.",
+   "quote": "The round, black-on-yellow warning sign is placed ahead of a public railroad-highway crossing.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-234",
+   "topic": "rail-crossings",
+   "ref": "Manual 2.15.3",
+   "q": "A train has just cleared a crossing with two sets of tracks. What should you do before going?",
+   "choices": [
+    "Go right away, since the train has passed",
+    "Wait for a flagger to wave you across",
+    "Sound your horn and go",
+    "Make sure no other train is coming, because one train can hide another"
+   ],
+   "answer": 3,
+   "why": "A train on one track can hide a train on the other. Look both ways and be sure nothing else is coming.",
+   "quote": "Remember that a train on one track may hide a train on the other track.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-235",
+   "topic": "rail-crossings",
+   "ref": "Manual 2.15.5",
+   "q": "While crossing railroad tracks, you should:",
+   "choices": [
+    "Shift to neutral and coast across",
+    "Shift to a higher gear to clear faster",
+    "Shift down halfway across",
+    "Not shift gears"
+   ],
+   "answer": 3,
+   "why": "Pick your gear before the tracks and stay in it all the way across.",
+   "quote": "Do not shift gears while crossing railroad tracks.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-236",
+   "topic": "rail-crossings",
+   "ref": "Manual 2.15.6",
+   "q": "Your truck gets stuck on the tracks. What's the first thing to do?",
+   "choices": [
+    "Set the brakes and walk toward the train waving your arms",
+    "Get out of the vehicle and away from the tracks",
+    "Uncouple the trailer and drive the tractor off",
+    "Stay in the cab and keep trying to rock it free"
+   ],
+   "answer": 1,
+   "why": "Get yourself clear first. Then find the emergency number posted at the crossing, call 911, and give the location, including the DOT number if posted.",
+   "quote": "get out of the vehicle and away from the tracks.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-237",
+   "topic": "rail-crossings",
+   "ref": "Manual 2.15.6",
+   "q": "Which of these vehicles can get hung up on a railroad crossing?",
+   "choices": [
+    "A lowboy",
+    "A car carrier",
+    "A possum-belly livestock trailer",
+    "All of the above"
+   ],
+   "answer": 3,
+   "why": "All of these are low-slung units that can bottom out on a raised crossing. So can a single-axle tractor pulling a long trailer with its landing gear set for a tandem tractor.",
+   "quote": "Low slung units (lowboy, car carrier, moving van, possum-belly livestock trailer).",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-238",
+   "topic": "rail-crossings",
+   "ref": "Manual 2.15.2",
+   "q": "At a crossing with flashing lights and gates, when can you go after stopping?",
+   "choices": [
+    "When the lights stop flashing, even if the gates are down",
+    "As soon as the train passes",
+    "When the gates go up and the lights have stopped flashing",
+    "When you can see the track is clear in both directions"
+   ],
+   "answer": 2,
+   "why": "Stay stopped until both things happen: the gates are up and the lights have stopped flashing.",
+   "quote": "Remain stopped until the gates go up and the lights have stopped flashing.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-239",
+   "topic": "mountain",
+   "ref": "Manual 2.16.1",
+   "q": "On a long, steep downgrade, what should be your main way of controlling speed?",
+   "choices": [
+    "Shifting to neutral and using the brakes",
+    "The parking brake",
+    "The braking effect of the engine",
+    "The service brakes, applied steadily"
+   ],
+   "answer": 2,
+   "why": "Engine braking does the main work. Your service brakes are just a supplement, so save them for when you really need to slow or stop.",
+   "quote": "You must use the braking effect of the engine as the principal way of controlling your speed.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-240",
+   "topic": "mountain",
+   "ref": "Manual 2.16.2",
+   "q": "When should you shift into a low gear for a steep downgrade?",
+   "choices": [
+    "Only if the brakes start to fade",
+    "Before you start down the grade",
+    "At the bottom of the grade",
+    "Halfway down, once speed builds"
+   ],
+   "answer": 1,
+   "why": "Get into low gear before you start down. If you try to downshift after you've picked up speed, you may not get into any gear and lose all engine braking.",
+   "quote": "Shift the transmission to a low gear before starting down the grade.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-241",
+   "topic": "mountain",
+   "ref": "Manual 2.16.2",
+   "q": "Compared with the gear you'd need to climb a hill, what gear may a modern truck need going down it?",
+   "choices": [
+    "The same gear",
+    "A lower gear",
+    "Neutral",
+    "A higher gear"
+   ],
+   "answer": 1,
+   "why": "Older trucks could use the same gear going down as going up. Modern trucks may need an even lower gear going down.",
+   "quote": "drivers of modern trucks may have to use lower gears going down a hill than would be required",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-242",
+   "topic": "mountain",
+   "ref": "Manual 2.16.4",
+   "q": "Your safe speed on a downgrade is 40 mph. Using the proper braking technique, when do you release the brakes?",
+   "choices": [
+    "At about 20 mph",
+    "At about 35 mph",
+    "At about 30 mph",
+    "Only when stopped"
+   ],
+   "answer": 1,
+   "why": "Brake just hard enough to feel a definite slowdown, release when you're about 5 mph below your safe speed, and repeat when you're back up to the safe speed.",
+   "quote": "approximately five mph below your \"safe\" speed, release the brakes.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-243",
+   "topic": "mountain",
+   "ref": "Manual 2.16.4",
+   "q": "With the proper downgrade braking technique, about how long should each brake application last?",
+   "choices": [
+    "About 3 seconds",
+    "About 30 seconds",
+    "About 1 second",
+    "About 10 seconds"
+   ],
+   "answer": 0,
+   "why": "Brake just hard enough to feel a definite slowdown for about three seconds, release, and repeat when you're back up to your safe speed.",
+   "quote": "This brake application should last for about three seconds.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-244",
+   "topic": "mountain",
+   "ref": "Manual 2.16.3",
+   "q": "Why does brake adjustment need to be checked often?",
+   "choices": [
+    "Brakes out of adjustment stop doing their share first, overloading the others",
+    "Out-of-adjustment brakes grab and lock the wheels",
+    "It's only required for hazmat loads",
+    "Adjusted brakes wear out faster"
+   ],
+   "answer": 0,
+   "why": "Every brake has to do its share. When some quit early, the rest overheat and can fade or fail.",
+   "quote": "Brakes out of adjustment will stop doing their share before those that are in adjustment.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-245",
+   "topic": "mountain",
+   "ref": "Manual 2.16",
+   "q": "What happens as your brakes fade from overheating?",
+   "choices": [
+    "Nothing until they're completely worn",
+    "You have to press harder and harder to get the same stopping power",
+    "They work better once fully hot",
+    "They grab harder"
+   ],
+   "answer": 1,
+   "why": "Hot brakes lose grip. You push harder to get the same stop, and if it keeps going you may not be able to slow or stop at all.",
+   "quote": "you have to apply them harder and harder to get the same stopping power.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-246",
+   "topic": "mountain",
+   "ref": "Manual 2.16.4",
+   "q": "How do escape ramps stop runaway vehicles?",
+   "choices": [
+    "With a long bed of loose, soft material",
+    "With steel cables that catch the trailer",
+    "With a concrete barrier wall",
+    "With rumble strips"
+   ],
+   "answer": 0,
+   "why": "The loose, soft material (sometimes combined with an upgrade) drags the vehicle to a stop without injuring the people inside. Know where the ramps are on your route.",
+   "quote": "Escape ramps use a long bed of loose, soft material to slow a runaway vehicle",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-247",
+   "topic": "emergencies",
+   "ref": "Manual 2.17.1",
+   "q": "Stopping is not always the safest thing to do in an emergency.",
+   "choices": [
+    "True",
+    "False"
+   ],
+   "answer": 0,
+   "why": "True. You can almost always turn to miss an obstacle faster than you can stop.",
+   "quote": "Stopping is not always the safest thing to do in an emergency.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-248",
+   "topic": "emergencies",
+   "ref": "Manual 2.17.1",
+   "q": "An oncoming driver has drifted into your lane. Which way should you move?",
+   "choices": [
+    "To your right",
+    "Toward the center line",
+    "Stay put and brake hard",
+    "To your left"
+   ],
+   "answer": 0,
+   "why": "A move to your right is best. If the other driver realizes what has happened, their natural reaction will be to swerve back into their own lane.",
+   "quote": "If an oncoming driver has drifted into your lane, a move to your right is best.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-249",
+   "topic": "emergencies",
+   "ref": "Manual 2.17.1",
+   "q": "You've swerved onto the shoulder to avoid a crash. When should you start using the brakes?",
+   "choices": [
+    "Once your speed drops to about 45 mph",
+    "Only after you're back on the pavement",
+    "Right away, as hard as you can",
+    "Once your speed drops to about 20 mph, then very gently"
+   ],
+   "answer": 3,
+   "why": "Let the truck slow to about 20 mph, then brake very gently. Keep one set of wheels on the pavement if you can.",
+   "quote": "avoid using the brakes until your speed has dropped to about 20 mph.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-250",
+   "topic": "emergencies",
+   "ref": "Manual 2.17.2",
+   "q": "What is controlled braking?",
+   "choices": [
+    "Pumping the brakes rapidly",
+    "Pushing the brake pedal down as hard as you can",
+    "Braking as hard as you can without locking the wheels",
+    "Using only the parking brake"
+   ],
+   "answer": 2,
+   "why": "Brake as hard as you can without locking up, and keep steering moves very small. Stomping the pedal isn't emergency braking; locked wheels mean no control.",
+   "quote": "apply the brakes as hard as you can without locking the wheels.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-251",
+   "topic": "emergencies",
+   "ref": "Manual 2.17.3",
+   "q": "Your hydraulic brake pedal suddenly goes to the floor. What can help?",
+   "choices": [
+    "Pump the brake pedal to build up pressure",
+    "Turn downhill to steer around traffic",
+    "Turn off the engine",
+    "Shift into neutral and coast"
+   ],
+   "answer": 0,
+   "why": "Sometimes pumping the pedal builds enough hydraulic pressure to stop. Downshifting, the separate parking brake, and an escape route like an uphill side road also help.",
+   "quote": "Sometimes pumping the brake pedal will generate enough hydraulic pressure to stop the vehicle.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-252",
+   "topic": "emergencies",
+   "ref": "Manual 2.17.3",
+   "q": "Your brakes fail on a downgrade. When should you head for an escape route?",
+   "choices": [
+    "Once your speed drops to 20 mph",
+    "As soon as you know your brakes don't work",
+    "Only if there's an escape ramp in sight",
+    "After trying the brakes a few more times"
+   ],
+   "answer": 1,
+   "why": "Move right away. The longer you wait, the faster you'll be going and the harder it gets to stop.",
+   "quote": "Make the move as soon as you know your brakes don't work.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-253",
+   "topic": "emergencies",
+   "ref": "Manual 2.17.4",
+   "q": "A tire blows out at highway speed. What should you do?",
+   "choices": [
+    "Shift into neutral right away",
+    "Steer sharply onto the shoulder",
+    "Hold the wheel firmly and stay off the brake until the vehicle slows",
+    "Brake hard to stop as quickly as possible"
+   ],
+   "answer": 2,
+   "why": "Unless you're about to hit something, stay off the brake. Grip the wheel with both hands, let the truck slow down, then brake gently and pull off.",
+   "quote": "Unless you're about to run into something, stay off the brake until the vehicle has slowed down.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-254",
+   "topic": "emergencies",
+   "ref": "Manual 2.18.3",
+   "q": "Where is the ABS malfunction lamp on a trailer?",
+   "choices": [
+    "Yellow lamp on the left side, front or rear corner",
+    "On the rear doors",
+    "Red lamp on the right side, middle",
+    "Only on the dashboard of the tractor"
+   ],
+   "answer": 0,
+   "why": "Trailers have a yellow ABS lamp on the left side, at either the front or rear corner. Tractors, trucks and buses have a yellow ABS lamp on the instrument panel.",
+   "quote": "Trailers will have yellow ABS malfunction lamps on the left side, either on the front or rear corner.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-255",
+   "topic": "emergencies",
+   "ref": "Manual 2.18.4",
+   "q": "How do antilock brakes (ABS) help you?",
+   "choices": [
+    "They increase your normal braking power",
+    "They always stop you in a shorter distance",
+    "They let you safely follow more closely",
+    "They let you keep steering around an obstacle while braking hard"
+   ],
+   "answer": 3,
+   "why": "ABS keeps the wheels from locking, so you can still steer while braking hard. It may or may not stop you faster.",
+   "quote": "You may or may not be able to stop faster with ABS, but you should be able to steer around an obstacle",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-256",
+   "topic": "emergencies",
+   "ref": "Manual 2.19.1",
+   "q": "Your drive wheels start spinning on ice as you accelerate. What should you do?",
+   "choices": [
+    "Turn the wheel sharply",
+    "Give it more gas to power through",
+    "Take your foot off the accelerator",
+    "Brake hard"
+   ],
+   "answer": 2,
+   "why": "Acceleration skids come from too much power to the drive wheels. Ease off the gas, and if it's very slippery, push the clutch in.",
+   "quote": "Taking your foot off the accelerator can easily stop them.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-257",
+   "topic": "emergencies",
+   "ref": "Manual 2.19.3",
+   "q": "You're in a front-wheel skid and the truck keeps going straight no matter how you steer. How do you stop the skid?",
+   "choices": [
+    "Turn the wheel harder",
+    "Speed up to regain traction",
+    "Let the vehicle slow down",
+    "Lock the brakes"
+   ],
+   "answer": 2,
+   "why": "In a front-wheel skid the only fix is to slow down. Stop turning and braking so hard, and slow as quickly as you can without skidding.",
+   "quote": "the only way to stop the skid is to let the vehicle slow down.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-258",
+   "topic": "emergencies",
+   "ref": "Manual 2.19.2",
+   "q": "To correct a drive-wheel braking skid, what's the first thing to do?",
+   "choices": [
+    "Accelerate",
+    "Turn the wheel away from the skid",
+    "Stop braking",
+    "Brake harder"
+   ],
+   "answer": 2,
+   "why": "Releasing the brakes lets the rear wheels roll again. Then counter-steer quickly, or the truck may skid the other way.",
+   "quote": "This will let the rear wheels roll again, and keep the rear wheels from sliding.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-259",
+   "topic": "crashes-fires",
+   "ref": "Manual 2.20.1",
+   "q": "You're involved in an accident. What's the main goal of protecting the area?",
+   "choices": [
+    "Keeping another accident from happening in the same spot",
+    "Preserving evidence for your insurance",
+    "Getting traffic moving again quickly",
+    "Keeping onlookers away from the vehicles"
+   ],
+   "answer": 0,
+   "why": "Get your vehicle to the side of the road if you can, turn on your flashers, and set out reflective triangles so other drivers see the scene in time.",
+   "quote": "keep another accident from happening in the same spot.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-260",
+   "topic": "crashes-fires",
+   "ref": "Manual 2.20.1",
+   "q": "You stop to help at someone else's accident. Where should you park?",
+   "choices": [
+    "On the opposite shoulder, facing traffic",
+    "Away from the accident",
+    "In the travel lane to block traffic",
+    "Right next to the wrecked vehicles"
+   ],
+   "answer": 1,
+   "why": "The area right around the crash is needed for emergency vehicles, so park away from it.",
+   "quote": "park away from the accident.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-261",
+   "topic": "crashes-fires",
+   "ref": "Manual 2.20.3",
+   "q": "When should you move a severely injured person at a crash scene?",
+   "choices": [
+    "Always, to get them comfortable",
+    "Never, under any circumstances",
+    "Only after 10 minutes",
+    "Only if fire or passing traffic makes it necessary"
+   ],
+   "answer": 3,
+   "why": "Leave them where they are unless fire or traffic puts them in danger. Stop heavy bleeding with direct pressure and keep them warm.",
+   "quote": "Don't move a severely injured person unless the danger of fire or passing traffic makes it necessary.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-262",
+   "topic": "crashes-fires",
+   "ref": "Manual 2.21.1",
+   "q": "Which of these is a cause of tire fires?",
+   "choices": [
+    "Under-inflated tires and duals that touch",
+    "New tread",
+    "Overinflated tires",
+    "Cold weather"
+   ],
+   "answer": 0,
+   "why": "Under-inflated tires and dual tires that touch are both causes. Check your tires, wheels and body for heat whenever you stop.",
+   "quote": "Under-inflated tires and duals that touch.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-263",
+   "topic": "crashes-fires",
+   "ref": "Manual 2.21.3",
+   "q": "A B:C fire extinguisher is NOT designed for which kind of fire?",
+   "choices": [
+    "Electrical fires",
+    "Burning wood, paper and cloth",
+    "Gasoline fires",
+    "Burning liquids"
+   ],
+   "answer": 1,
+   "why": "B:C handles electrical fires and burning liquids. For wood, paper and cloth you need an A:B:C extinguisher.",
+   "quote": "The B:C type fire extinguisher is designed to work on electrical fires and burning liquids.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-264",
+   "topic": "crashes-fires",
+   "ref": "Manual 2.21.3",
+   "q": "When using a fire extinguisher, how close should you get to the fire?",
+   "choices": [
+    "Stay as far away from the fire as possible",
+    "It doesn't matter",
+    "As close as possible so none is wasted",
+    "Within arm's length"
+   ],
+   "answer": 0,
+   "why": "Stay as far back as you can, stand upwind, and aim at the base of the fire, not up in the flames.",
+   "quote": "When using the extinguisher, stay as far away from the fire as possible.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-265",
+   "topic": "crashes-fires",
+   "ref": "Manual 2.21.3",
+   "q": "There's a fire in the cargo of your van trailer. What should you do with the doors?",
+   "choices": [
+    "Open them partway to let smoke out",
+    "Open the rear doors only",
+    "Open them to get to the fire",
+    "Keep them shut"
+   ],
+   "answer": 3,
+   "why": "Opening the doors feeds the fire oxygen and can make it burn very fast. That goes double for hazardous materials.",
+   "quote": "keep the doors shut, especially if your cargo contains hazardous materials.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-266",
+   "topic": "crashes-fires",
+   "ref": "Manual 2.21.3",
+   "q": "Your truck catches fire while you're driving. Where should you stop?",
+   "choices": [
+    "In an open area away from buildings, trees, brush and other vehicles",
+    "At the nearest service station",
+    "In the nearest parking lot",
+    "Under an overpass for cover"
+   ],
+   "answer": 0,
+   "why": "Get off the road and stop in the open. Never pull into a service station. Then call emergency services with your problem and location.",
+   "quote": "Park in an open area, away from buildings, trees, brush, other vehicles.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-301",
+   "topic": "alcohol-hazmat",
+   "ref": "Manual 2.22.1",
+   "q": "A driver has had several drinks and wants to sober up before driving. What actually works?",
+   "choices": [
+    "A cold shower",
+    "Plenty of fresh air",
+    "Only time",
+    "Black coffee"
+   ],
+   "answer": 2,
+   "why": "Your liver clears alcohol at a fixed rate, so only time sobers you up. Coffee, a cold shower or fresh air won't lower your BAC.",
+   "quote": "only time, not black coffee or a cold shower, will sober you up.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-302",
+   "topic": "alcohol-hazmat",
+   "ref": "Manual 2.22.1",
+   "q": "Which of these holds about the same amount of alcohol as a 12-ounce beer?",
+   "choices": [
+    "A 12-ounce glass of table wine",
+    "A 1.5-ounce shot of 80-proof liquor",
+    "A 5-ounce glass of 80-proof liquor",
+    "Half a 12-ounce beer"
+   ],
+   "answer": 1,
+   "why": "The manual counts one drink as a 12-oz beer, a 5-oz glass of wine, or a 1.5-oz shot of 80-proof liquor. They all carry the same alcohol.",
+   "quote": "One drink is 1.5 oz. of 80 proof liquor, 12 oz. of beer, or 5 oz. of table wine.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-303",
+   "topic": "alcohol-hazmat",
+   "ref": "Manual 2.22.2",
+   "q": "When is it OK to drive after taking a prescription drug?",
+   "choices": [
+    "Only if you don't feel drowsy",
+    "Only after waiting at least 4 hours",
+    "Only if your doctor tells you it won't affect safe driving",
+    "Any time, as long as it was legally prescribed"
+   ],
+   "answer": 2,
+   "why": "A legal prescription isn't enough by itself. The doctor has to tell you it won't hurt your ability to drive safely.",
+   "quote": "is permitted if the doctor informs the driver that it will not affect safe driving ability.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-304",
+   "topic": "alcohol-hazmat",
+   "ref": "Manual 2.22.3",
+   "q": "You become too sick to drive safely, and it's an emergency. What may you do?",
+   "choices": [
+    "Stop right where you are, even in a travel lane",
+    "Drive to the nearest place where you can safely stop",
+    "Keep driving to your destination, but slower",
+    "Finish your shift, then stop"
+   ],
+   "answer": 1,
+   "why": "Normally you shouldn't drive at all when you're that sick. In an emergency the manual lets you go only as far as the nearest safe place to stop.",
+   "quote": "However, in case of an emergency, you may drive to the nearest place where you can safely stop.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-305",
+   "topic": "alcohol-hazmat",
+   "ref": "Manual 2.23.2",
+   "q": "You're hauling hazardous materials and step out of the truck. Where do the hazmat shipping papers go?",
+   "choices": [
+    "On the driver's seat",
+    "In the glove box",
+    "In the sleeper berth",
+    "In the trailer with the cargo"
+   ],
+   "answer": 0,
+   "why": "While driving they go in the driver's door pouch or in clear view within reach. When you leave the cab, they go on the driver's seat so responders can find them.",
+   "quote": "On the driver's seat when out of the vehicle.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-306",
+   "topic": "alcohol-hazmat",
+   "ref": "Manual 2.23.3",
+   "q": "What is the minimum number of placards a placarded vehicle must have?",
+   "choices": [
+    "One, on the rear",
+    "Two, front and rear",
+    "Four, one on the front, rear and each side",
+    "Six"
+   ],
+   "answer": 2,
+   "why": "A placarded vehicle needs at least four identical placards: front, rear and both sides, so they can be read from every direction.",
+   "quote": "A placarded vehicle must have at least four identical placards.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-307",
+   "topic": "alcohol-hazmat",
+   "ref": "Manual 2.23.3",
+   "q": "You can drive a vehicle carrying hazardous materials without a hazmat endorsement when:",
+   "choices": [
+    "The load does not require placards",
+    "The trip stays inside Virginia",
+    "Your employer gives you written permission",
+    "The trip is under 50 miles"
+   ],
+   "answer": 0,
+   "why": "The line is drawn at placards. If the load needs placards, you need the H endorsement, and driving it without one is a crime.",
+   "quote": "You can drive a vehicle that carries hazardous materials if it does not require placards.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-308",
+   "topic": "alcohol-hazmat",
+   "ref": "Manual 2.23.3",
+   "q": "Why are hazardous materials placards used?",
+   "choices": [
+    "To identify the shipping company",
+    "To show the cargo's weight for weigh stations",
+    "To show which route the truck is allowed to use",
+    "To warn others of hazardous materials"
+   ],
+   "answer": 3,
+   "why": "Placards are signs on the outside of the vehicle that warn others, including emergency crews, about the hazard class of what you're carrying.",
+   "quote": "Placards are used to warn others of hazardous materials.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-309",
+   "topic": "crashes-fires",
+   "ref": "Manual 2.21.3",
+   "q": "A fire involving gasoline, oil or grease is which class of fire?",
+   "choices": [
+    "Class A",
+    "Class B",
+    "Class C",
+    "Class D"
+   ],
+   "answer": 1,
+   "why": "Class B covers burning liquids like gasoline, oil and grease. You put it out by smothering or cooling it with carbon dioxide or dry chemicals, not water.",
+   "quote": "B Gasoline, Oil, Grease, Other Greasy Liquids",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-310",
+   "topic": "cargo",
+   "ref": "Manual 3",
+   "q": "Someone else loaded and secured your trailer. Who is responsible for inspecting the cargo and spotting overloads?",
+   "choices": [
+    "The shipper who loaded it",
+    "You, the driver",
+    "Nobody, once the trailer is sealed",
+    "The dock supervisor"
+   ],
+   "answer": 1,
+   "why": "It's on you whether or not you did the loading. You're responsible for inspecting the cargo and recognizing overloads and poor balance.",
+   "quote": "Whether or not you load and secure the cargo yourself, you are responsible for:",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-311",
+   "topic": "cargo",
+   "ref": "Manual 3",
+   "q": "Along with not blocking your view ahead or to the sides, your cargo must not restrict your access to:",
+   "choices": [
+    "The fuel tank caps",
+    "The fifth wheel release",
+    "The sleeper berth",
+    "Your emergency equipment"
+   ],
+   "answer": 3,
+   "why": "Part of the driver's cargo duty is making sure the load doesn't block your view or keep you from getting to emergency equipment.",
+   "quote": "does not restrict your access to emergency equipment.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-312",
+   "topic": "cargo",
+   "ref": "Manual 3.1",
+   "q": "After you start a trip, when should you first re-inspect the cargo and its securing devices?",
+   "choices": [
+    "Within the first 25 miles",
+    "Within the first 50 miles",
+    "Within the first 100 miles",
+    "Within the first 150 miles"
+   ],
+   "answer": 1,
+   "why": "Loads settle and straps loosen early, so check within the first 50 miles and fix anything that needs it.",
+   "quote": "Inspect the cargo and its securing devices again within the first 50 miles after beginning a trip.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-313",
+   "topic": "cargo",
+   "ref": "Manual 3.1",
+   "q": "After that first check, how often should you re-check your cargo while driving?",
+   "choices": [
+    "Every 2 hours or 100 miles",
+    "Every 3 hours or 150 miles",
+    "Every 5 hours or 250 miles",
+    "Only at the end of each day"
+   ],
+   "answer": 1,
+   "why": "Re-check after every 3 hours or 150 miles, and also after every break you take.",
+   "quote": "After you have driven for 3 hours or 150 miles.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-314",
+   "topic": "cargo",
+   "ref": "Manual 3.2.2",
+   "q": "In which situations may it be unsafe to drive at the legal maximum weight?",
+   "choices": [
+    "In bad weather or in mountains",
+    "On interstate highways",
+    "At night",
+    "When hauling a sealed load"
+   ],
+   "answer": 0,
+   "why": "Legal doesn't always mean safe. Heavy loads are harder to slow and control in bad weather or on mountain grades.",
+   "quote": "During bad weather or in mountains, it may not be safe to operate at legal maximum weights.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-315",
+   "topic": "cargo",
+   "ref": "Manual 3.2.4",
+   "q": "What can happen if there isn't enough weight on the front (steering) axle?",
+   "choices": [
+    "The drive wheels will grip better",
+    "The brakes will overheat",
+    "Hard steering",
+    "The steering axle may be too light to steer safely"
+   ],
+   "answer": 3,
+   "why": "Too little weight up front can leave the steering axle too light to steer safely. Too much weight there causes the opposite problem: hard steering.",
+   "quote": "can make the steering axle weight too light to steer safely.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-316",
+   "topic": "cargo",
+   "ref": "Manual 3.2.3",
+   "q": "To keep a load from being top-heavy, how should you arrange it?",
+   "choices": [
+    "Put the heaviest parts on top of the lightest parts",
+    "Put the heaviest parts under the lightest parts",
+    "Stack everything as high as possible to save floor space",
+    "Put the heaviest parts at the very rear"
+   ],
+   "answer": 1,
+   "why": "A high center of gravity makes rollovers more likely, especially in curves. Keep the load low with the heavy stuff on the bottom.",
+   "quote": "Put the heaviest parts of the cargo under the lightest parts.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-317",
+   "topic": "cargo",
+   "ref": "Manual 3.3.2",
+   "q": "What is the minimum number of tie-downs for any flatbed load, no matter how small?",
+   "choices": [
+    "One",
+    "Two",
+    "Three",
+    "Four"
+   ],
+   "answer": 1,
+   "why": "Even a small piece of cargo needs at least two tie-downs.",
+   "quote": "No matter how small the cargo, it should have at least two tie-downs.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-318",
+   "topic": "cargo",
+   "ref": "Manual 3.3.2",
+   "q": "How many tie-downs should a 40-foot load have, at minimum?",
+   "choices": [
+    "Two",
+    "Three",
+    "Four",
+    "Eight"
+   ],
+   "answer": 2,
+   "why": "The rule is at least one tie-down for every ten feet of cargo, so 40 feet means at least four.",
+   "quote": "Cargo should have at least one tie-down for each ten feet of cargo.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-319",
+   "topic": "cargo",
+   "ref": "Manual 3.3.2",
+   "q": "The combined working load limit of all your tie-downs must be at least how much of the cargo's weight?",
+   "choices": [
+    "One-quarter",
+    "One-half",
+    "Equal to the weight",
+    "Twice the weight"
+   ],
+   "answer": 1,
+   "why": "Add up the working load limits of all the tie-downs on a piece of cargo; the total has to be at least half of what it weighs.",
+   "quote": "must be at least one-half times the weight of the article or group of articles.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-320",
+   "topic": "cargo",
+   "ref": "Manual 3.3.4",
+   "q": "What are the two basic reasons for covering cargo on an open bed?",
+   "choices": [
+    "To meet weigh-station rules and reduce fuel use",
+    "To keep the load cool and prevent theft",
+    "To hide the cargo and reduce wind drag",
+    "To protect people from spilled cargo and protect the cargo from weather"
+   ],
+   "answer": 3,
+   "why": "Covers keep cargo from spilling onto other people and keep weather off the load.",
+   "quote": "To protect people from spilled cargo.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-321",
+   "topic": "cargo",
+   "ref": "Manual 3.3.5",
+   "q": "You can't inspect a sealed load. What should you still check before hauling it?",
+   "choices": [
+    "That the seal number matches your log book",
+    "Nothing; the shipper is responsible",
+    "That you don't exceed gross weight and axle weight limits",
+    "That the load has at least four tie-downs"
+   ],
+   "answer": 2,
+   "why": "You can't open a sealed load, but you can still make sure the truck isn't over its gross weight or axle weight limits.",
+   "quote": "You cannot inspect sealed loads, but you should check that you don't exceed gross weight and axle weight limits.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-322",
+   "topic": "cargo",
+   "ref": "Manual 3.3.3",
+   "q": "What does a front-end header board (\"headache rack\") do?",
+   "choices": [
+    "Protects you from your cargo in a crash or emergency stop",
+    "Holds the cargo cover in place",
+    "Shields the cargo from wind",
+    "Carries the hazmat placards"
+   ],
+   "answer": 0,
+   "why": "The header board sits between you and the load so cargo can't slide forward into the cab in a crash or hard stop.",
+   "quote": "Front-end header boards (\"headache racks\") protect you from your cargo in case of a crash or emergency stop.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-323",
+   "topic": "cargo",
+   "ref": "Manual 3.4.3",
+   "q": "You're hauling livestock but have less than a full load. What should you use?",
+   "choices": [
+    "Nothing; the animals will settle on their own",
+    "A tarp over the trailer",
+    "False bulkheads to keep the animals bunched together",
+    "Extra tie-downs on each animal"
+   ],
+   "answer": 2,
+   "why": "Loose livestock can shift around and make the truck handle badly. False bulkheads keep them bunched, but they can still lean on curves, so take care.",
+   "quote": "With less than a full load, use false bulkheads to keep livestock bunched together.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-324",
+   "topic": "licensing",
+   "ref": "Virginia Supplement: Commercial Learner's Permit",
+   "q": "How long is a Virginia commercial learner's permit (CLP) valid?",
+   "choices": [
+    "Six months",
+    "One year",
+    "Two years",
+    "Until you pass the skills test, however long that takes"
+   ],
+   "answer": 1,
+   "why": "Your permit lasts one year, so plan to finish training and the skills test inside that window.",
+   "quote": "Your permit will be valid for one year.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-326",
+   "topic": "licensing",
+   "ref": "Virginia Supplement: Commercial Learner's Permit",
+   "q": "With a CLP, you may drive a commercial vehicle only when:",
+   "choices": [
+    "Any adult with a regular driver's license rides with you",
+    "You drive during daylight hours",
+    "You stay on private property",
+    "A person licensed to drive the same type of vehicle is with you"
+   ],
+   "answer": 3,
+   "why": "The person riding with you has to be licensed for the same type of vehicle you're driving.",
+   "quote": "only when a person licensed to drive the same type of vehicle is with you.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-329",
+   "topic": "licensing",
+   "ref": "Virginia Supplement: CDL Endorsements",
+   "q": "Which endorsement lets you pull double or triple trailers?",
+   "choices": [
+    "X",
+    "N",
+    "T",
+    "H"
+   ],
+   "answer": 2,
+   "why": "T is for doubles and triples. H is hazmat, N is tank, and X is tank plus hazmat.",
+   "quote": "Permits you to drive a double or triple trailer.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-330",
+   "topic": "licensing",
+   "ref": "Virginia Supplement: CDL Restrictions",
+   "q": "What does an L restriction on a Virginia CDL mean?",
+   "choices": [
+    "You must wear corrective lenses",
+    "You may not drive a vehicle with full air or air-over-hydraulic brakes",
+    "You may not drive outside Virginia",
+    "You may only drive a vehicle with an automatic transmission"
+   ],
+   "answer": 1,
+   "why": "L means no air brakes of either kind. To remove it you pass the air brakes knowledge test and take the road test in an air-brake vehicle.",
+   "quote": "You may not operate a vehicle with Full Air or Air over Hydraulic brakes.",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-331",
+   "topic": "licensing",
+   "ref": "Virginia Supplement: Vision Standards",
+   "q": "What visual acuity does Virginia require for a CDL?",
+   "choices": [
+    "20/20 in each eye without glasses",
+    "20/40 or better in each eye, with or without corrective lenses",
+    "20/40 in your better eye only",
+    "20/60 in each eye with corrective lenses"
+   ],
+   "answer": 1,
+   "why": "You need 20/40 or better in each eye; glasses or contacts are allowed. You also need at least 140 degrees of horizontal vision.",
+   "quote": "20/40 or better vision in each eye with or without corrective lenses",
+   "audit": "pass"
+  },
+  {
+   "id": "gk-332",
+   "topic": "licensing",
+   "ref": "Virginia Supplement: ELDT",
+   "q": "Which of these people must complete Entry-Level Driver Training (ELDT)?",
+   "choices": [
+    "A CDL holder renewing without upgrading a class or endorsement",
+    "Someone driving a rental moving van for personal use",
+    "Someone getting a Class A or Class B CDL for the first time"
+   ],
+   "answer": 2,
+   "why": "ELDT applies to first-time Class A or B, upgrading from B to A, and first-time H, P or S endorsements. Existing CDL holders who aren't upgrading are exempt, and personal-use drivers don't need a CDL at all.",
+   "quote": "Obtain a Class A or Class B commercial driver's license for the first time",
+   "audit": "pass"
+  }
+ ]
+}

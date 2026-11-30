@@ -1,0 +1,80 @@
+{
+ "gk-102": {
+  "verdict": "PASS",
+  "defect": "Annotation only (not a defect): >16,000 / >26,000 are technically also over 10,000, but the stem asks for the threshold, standard DMV phrasing.",
+  "correction": "",
+  "evidence": "Sec 1 CDL Classifications: 'Any combination of vehicles with gross combination weight rating (GCWR) of 26,001 or more pounds falls in Group A' + 'provided the GVWR of the vehicle(s) being towed is more than 10,000 pounds'; Class B: 'towing another vehicle not in excess of 10,000 pounds GVWR' (dmv60a offset 0). Revised why is accurate."
+ },
+ "gk-108": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "dmv60v: 'you will be required to obtain and hold a commercial learner's permit for a minimum of 14 days' under heading 'CDL Endorsements' (preceded by 'Class C', followed by 'Commercial Learner's Permit Endorsements and Automatic Restrictions'). Ref correct."
+ },
+ "gk-111": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "1.3.2: 'It is illegal to operate a CMV if your blood alcohol concentration (BAC) is .04% or more.' / 'You will be put out-of-service for 24 hours if you have any detectable amount of alcohol under .04%.' (dmv60a offset 0)"
+ },
+ "gk-127": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.1.5 Step 3: 'Pressure should build from 50 to 90 psi within 3 minutes.' / 'Build air pressure to governor cut-out (usually around 120 \u2013 140 psi.' (dmv60a offset 0)"
+ },
+ "gk-129": {
+  "verdict": "FIX",
+  "defect": "Second defensible answer: Section 3.1 lists 'After every break you take during driving.' as a re-inspection trigger, so 'Every time you stop for fuel' is partly correct under the manual. Key, why, quote, ref otherwise correct.",
+  "correction": "{\"choices\": [\"Only at the start of the trip\", \"Within the first 50 miles, then every 150 miles or every 3 hours, whichever comes first\", \"Within the first 100 miles, then every 250 miles\", \"Within the first 25 miles, then every 100 miles or every 2 hours, whichever comes first\"]}",
+  "evidence": "3.1: 'Inspect the cargo and its securing devices again within the first 50 miles after beginning a trip.' / 'After you have driven for 3 hours or 150 miles.' / 'After every break you take during driving.' (dmv60a offset 200000); 2.1.6: 'must inspect the securement of the cargo within the first 50 miles of a trip' (offset 0)"
+ },
+ "gk-133": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.2.4: 'Use the lowest reverse gear. That way you can more easily correct any steering errors.' plus stopping quickly as the other reason (dmv60a offset 0)"
+ },
+ "gk-137": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.2.2: 'Hold the steering wheel firmly with both hands.' / hands on opposite sides / curb or pothole could pull the wheel away (dmv60a offset 0)"
+ },
+ "gk-139": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.3.1: 'There are two ways of knowing when to shift:' 'Use Engine Speed (rpm)' 'Use Road Speed (mph)' (dmv60a offset 0)"
+ },
+ "gk-154": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.6.1: 'At 55 mph this accounts for 142 feet traveled.' / 'At 55 mph this accounts for 61 feet traveled.' / 'At 55 mph on dry pavement with good brakes, it can take about 216 feet.' / 'At 55 mph, your vehicle will travel a minimum of 419 feet.' (dmv60a offset 0)"
+ },
+ "gk-214": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.8.2: 'these speeds may be safe for automobiles, but may not be safe for larger or heavily loaded vehicles' / 'Make sure you are going slowly enough before you get on the curved part' / 'Exits that go downhill and turn at the same time can be especially dangerous.' (dmv60a offset 100000)"
+ },
+ "gk-223": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.11.2: 'If you are drowsy, the only safe cure is to get off the road and get some sleep.' / 'Caffeine consumption can increase awareness for a few hours' / 'go to sleep for the night or take a 15 \u2013 20 minute nap'. Radio not mentioned anywhere as an aid; 'Turning up the radio' is clearly wrong against 'only safe cure'. Key is the only defensible answer (dmv60a offset 100000)"
+ },
+ "gk-248": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.17.1: 'If an oncoming driver has drifted into your lane, a move to your right is best.' / 'If that driver realizes what has happened, the natural response will be to return to his or her own lane.' (dmv60a offset 100000)"
+ },
+ "gk-301": {
+  "verdict": "PASS",
+  "defect": "Annotation only: 'won't lower your BAC' paraphrases the manual's 'will sober you up'; consistent with the manual, not a defect.",
+  "correction": "",
+  "evidence": "2.22.1: 'The liver can only process one-third an ounce of alcohol per hour' / 'This is a fixed rate, so only time, not black coffee or a cold shower, will sober you up.' (dmv60a offset 100000). Fresh air: only in Sec 2 TYK 'Coffee and a little fresh air will help a drinker sober up. True or False?' (no answer printed); ruled out by 'only time'."
+ }
+}

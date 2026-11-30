@@ -1,0 +1,194 @@
+{
+ "gk-131": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.2.4 'Back to the driver's side so that you can see better.' / 'Backing toward the right side is very dangerous because you can't see as well.' (offset 0)"
+ },
+ "gk-132": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.2.4 'Agree on a signal for \"stop.\"' + TYK 2.2-2.3: 'What's the most important hand signal that you and the helper should agree on?' (offset 0)"
+ },
+ "gk-133": {
+  "verdict": "FIX",
+  "defect": "why overstates: manual gives the lowest reverse gear's reasons as easier steering correction and quick stopping, not 'back as slowly as possible'.",
+  "correction": "{\"why\": \"The lowest reverse gear makes it easier to correct steering mistakes, and you can stop quickly if you need to.\"}",
+  "evidence": "2.2.4 'Use the lowest reverse gear.' 'That way you can more easily correct any steering errors.' ... 'stop quickly if necessary.' (offset 0)"
+ },
+ "gk-134": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.2.1 'partly engage the clutch before you take your right foot off the brake.' 'Put on the parking brake whenever necessary to keep from rolling back.' TYK: 'If stopped on a hill, how can you start moving without rolling back?' (offset 0)"
+ },
+ "gk-135": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.2.1 'When pulling a trailer, rough acceleration can damage the coupling.' 'Speed up smoothly and gradually so the vehicle does not jerk.' (offset 0)"
+ },
+ "gk-136": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.2.1 'If the drive wheels begin to spin, take your foot off the accelerator.' 'If you use too much power, the drive wheels may spin.' (offset 0)"
+ },
+ "gk-137": {
+  "verdict": "FIX",
+  "defect": "why overstates: manual names a curb or pothole pulling the wheel away; it does not mention a tire failing.",
+  "correction": "{\"why\": \"If you hit a curb or a pothole, the wheel can pull away from your hands unless you hold it firmly with both hands.\"}",
+  "evidence": "2.2.2 'Hold the steering wheel firmly with both hands.' 'Your hands should be on opposite sides of the wheel.' 'If you hit a curb or a pothole (chuckhole), the wheel could pull away from your hands.' No mention of tires. (offset 0)"
+ },
+ "gk-138": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.2.3 'If you have a manual transmission, push the clutch in when the engine is close to idle.' (offset 0)"
+ },
+ "gk-139": {
+  "verdict": "FIX",
+  "defect": "bad quote: the quote is only the lead-in sentence and does not prove the answer (rpm and mph).",
+  "correction": "{\"quote\": \"There are two ways of knowing when to shift: Use Engine Speed (rpm). Use Road Speed (mph).\"}",
+  "evidence": "2.3.1 'There are two ways of knowing when to shift:' 'Use Engine Speed (rpm).' 'Use Road Speed (mph).' (offset 0)"
+ },
+ "gk-140": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.3.1 special conditions: 'Before Starting Down a Hill' and 'Before Entering a Curve'. (offset 0)"
+ },
+ "gk-141": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.3.1 'Make sure you are in a low enough gear, usually lower than the gear required to climb the same hill.' 'Otherwise, the brakes can overheat and lose their braking power.' (offset 0)"
+ },
+ "gk-142": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.3.1 'Most heavy vehicles with unsynchronized manual transmissions require double clutching to change gears.' 'If equipped with a synchronized manual transmission, double clutching is NOT required.' (offset 0)"
+ },
+ "gk-143": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.3.3 'You can select a low range to get greater engine braking when going down grades.' 'The lower ranges prevent the transmission from shifting up beyond the selected gear.' (offset 0)"
+ },
+ "gk-144": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.3.4 'you should turn the retarder off whenever the road is wet, icy, or snow covered.' 'When your drive wheels have poor traction, the retarder may cause them to skid.' (offset 0)"
+ },
+ "gk-145": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.4.1 'Most good drivers look at least 12 to 15 seconds ahead.' (offset 0)"
+ },
+ "gk-146": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.4.1 'At lower speeds, that's about one block.' 'At highway speeds it's about a quarter of a mile.' (offset 0)"
+ },
+ "gk-147": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.4.2 'everything appears smaller in a convex mirror...' 'Things also seem farther away than they really are.' 'curved (convex...) mirrors that show a wider area.' (offset 0)"
+ },
+ "gk-148": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.4.2 'Mirror adjustment should be checked prior to the start of any trip' ... 'can only be checked accurately when the trailer(s) are straight.' (offset 0)"
+ },
+ "gk-149": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.5.1 'Some drivers try to help out others by signaling when it is safe to pass. You should not do this.' 'You could be blamed...' (offset 0)"
+ },
+ "gk-150": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.5.2 'be sure to turn on the four-way emergency flashers' 'you must put out your emergency warning devices within ten minutes.' (offset 0)"
+ },
+ "gk-151": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.5.2 'place warning devices 10 feet, 100 feet, and 200 feet toward the approaching traffic.' (offset 0)"
+ },
+ "gk-152": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.5.2 'within 10 feet of the front or rear corners to mark the location of the vehicle and 100 feet behind and ahead of the vehicle.' (offset 0)"
+ },
+ "gk-153": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.6.1 'Perception Distance + Reaction Distance + Braking Distance = Total Stopping Distance' (offset 0)"
+ },
+ "gk-154": {
+  "verdict": "FIX",
+  "defect": "why overstates: manual's football-field comparison is for 60 mph, not 55 mph / 419 feet.",
+  "correction": "{\"why\": \"142 feet to notice, 61 feet to react and about 216 feet to brake add up to at least 419 feet.\"}",
+  "evidence": "2.6.1 'At 55 mph your vehicle will travel a minimum of 419 feet'; 142 ft perception, 61 ft reaction, 'about 216 feet' braking. Football field comparison is made only at 60 mph: 'At 60 mph, your stopping distance is greater than the length of a football field.' (offset 0)"
+ },
+ "gk-155": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.6.1 'When you double your speed from 20 to 40 mph the impact is 4 times greater. The braking distance is also 4 times longer.' (offset 0)"
+ },
+ "gk-156": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.6.1 'Empty trucks require greater stopping distances because an empty vehicle has less traction.' TYK: 'Empty trucks have the best braking. True or False?' (offset 0)"
+ },
+ "gk-157": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.6.2 'Reduce speed by about one-third (e.g., slow from 55 to about 35 mph) on a wet road.' (offset 0)"
+ },
+ "gk-158": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.6.2 'On packed snow, reduce speed by a half, or more.' 'If the surface is icy, reduce speed to a crawl and stop driving as soon as you can safely do so.' (offset 0)"
+ },
+ "gk-159": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.6.2 'Hydroplaning can occur at speeds as low as 30 mph if there is a lot of water.' 'more likely if tire pressure is low, or the tread is worn.' (offset 0)"
+ },
+ "gk-160": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.6.2 'You can regain control by releasing the accelerator and pushing in the clutch.' '...let the wheels turn freely.' 'do not use the brakes to slow down' (offset 0)"
+ },
+ "gk-161": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.6.2 'Black ice is a thin layer that is clear enough that you can see the road underneath it.' 'It makes the road look wet.' 'Any time the temperature is below freezing, and the road looks wet, watch out for black ice.' (offset 0)"
+ },
+ "gk-162": {
+  "verdict": "PASS",
+  "defect": "",
+  "correction": "",
+  "evidence": "2.6.3 'Slow to a safe speed before you enter a curve.' 'Braking in a curve is dangerous because it is easier to lock the wheels and cause a skid.' (offset 0)"
+ }
+}
